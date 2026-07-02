@@ -1784,8 +1784,8 @@ body.pagina-error {
   }
 }
 /* ========================================
-  Pagina de inscripcion
-  ======================================== */
+   Pagina de inscripcion
+   ======================================== */
 .pagina-inscripcion-campus {
   padding-top: 0;
 }
@@ -1924,6 +1924,6 @@ body.pagina-error {
     box-shadow: 0 12px 28px rgba(3, 38, 82, 0.18);
   }
   .iframe-formulario-campus iframe {
-    min-height: 3700px;
+    min-height: 4400px;
   }
 }
