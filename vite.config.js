@@ -8,6 +8,7 @@ export default defineConfig({
         index: resolve(__dirname, "index.html"),
         quienesSomos: resolve(__dirname, "quienes-somos.html"),
         informacion: resolve(__dirname, "informacion.html"),
+        inscripcion: resolve(__dirname, "inscripcion.html"),
         notFound: resolve(__dirname, "404.html")
       }
     }

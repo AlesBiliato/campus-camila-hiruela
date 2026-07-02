@@ -1783,11 +1783,9 @@ body.pagina-error {
     padding: 12px 22px;
   }
 }
-
 /* ========================================
-   Pagina de inscripcion
-   ======================================== */
-
+  Pagina de inscripcion
+  ======================================== */
 .pagina-inscripcion-campus {
   padding-top: 0;
 }
@@ -1868,6 +1866,14 @@ body.pagina-error {
   line-height: 1.55;
 }
 
+.confirmacion-pago-inscripcion span {
+  display: block;
+}
+
+.confirmacion-pago-inscripcion span + span {
+  margin-top: 0.25rem;
+}
+
 .resaltar-antes-inscripcion {
   display: inline-block;
   padding: 0 0.18em;
@@ -1909,24 +1915,14 @@ body.pagina-error {
   text-underline-offset: 4px;
 }
 
-
-.confirmacion-pago-inscripcion span {
-  display: block;
-}
-
-.confirmacion-pago-inscripcion span + span {
-  margin-top: 0.25rem;
-}
 @media (max-width: 768px) {
   .pagina-inscripcion-campus {
     padding-top: 1.5rem;
   }
-
   .iframe-formulario-campus {
     border-radius: 16px;
     box-shadow: 0 12px 28px rgba(3, 38, 82, 0.18);
   }
-
   .iframe-formulario-campus iframe {
     min-height: 3700px;
   }
