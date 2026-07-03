@@ -180,37 +180,96 @@
     height: 22px;
   }
 }
+@media (min-width: 768px) and (max-width: 820px) {
+  .franja-contacto-campus {
+    width: min(100% - 20px, 1040px);
+    padding: 8px 12px;
+    gap: 6px;
+  }
+
+  .franja-contacto-campus-index,
+  .franja-contacto-campus-interna {
+    grid-template-columns: minmax(52px, 64px) minmax(0, 1fr) minmax(52px, 64px);
+    column-gap: 8px;
+  }
+
+  .grupo-contacto-campus,
+  .franja-contacto-campus-index .grupo-contacto-campus,
+  .franja-contacto-campus-interna .grupo-contacto-campus {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .item-contacto-campus,
+  .franja-contacto-campus-index .item-contacto-campus,
+  .franja-contacto-campus-interna .item-contacto-campus {
+    width: 100%;
+    min-width: 0;
+    justify-content: center;
+    padding: 8px 0;
+    min-height: 40px;
+    gap: 0;
+  }
+
+  .item-contacto-campus span,
+  .franja-contacto-campus-index .item-contacto-campus span,
+  .franja-contacto-campus-interna .item-contacto-campus span {
+    display: none;
+  }
+
+  .item-contacto-campus img,
+  .franja-contacto-campus-index .item-contacto-campus img,
+  .franja-contacto-campus-interna .item-contacto-campus img {
+    width: 19px;
+    height: 19px;
+  }
+
+  .entidad-campus img {
+    max-width: 58px;
+    max-height: 38px;
+  }
+}
 @media (max-width: 767px) {
   .franja-contacto-campus {
-    width: 95%;
-    padding: clamp(5px, 0.9dvh, 8px);
-    gap: clamp(5px, 1vw, 8px);
+    width: min(100% - 12px, 1040px);
+    padding: clamp(5px, 0.9dvh, 8px) clamp(6px, 2.2vw, 10px);
+    gap: clamp(4px, 1vw, 6px);
     margin: clamp(4px, 0.8dvh, 8px) auto;
     flex-wrap: nowrap;
   }
   .franja-contacto-campus-index,
   .franja-contacto-campus-interna {
-    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-columns: minmax(36px, 48px) minmax(0, 1fr) minmax(36px, 48px);
+    column-gap: clamp(4px, 1vw, 6px);
   }
   .grupo-contacto-campus {
-    gap: clamp(5px, 1vw, 8px);
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(4px, 1vw, 6px);
     width: 100%;
-    justify-content: center;
+    min-width: 0;
+    justify-content: stretch;
   }
   .item-contacto-campus {
+    width: 100%;
+    min-width: 0;
     justify-content: center;
-    padding: clamp(7px, 1.4dvh, 10px);
+    padding: clamp(6px, 1.1dvh, 8px) 0;
+    min-height: clamp(34px, 8.5vw, 40px);
     border-radius: 12px;
     img {
-      width: clamp(18px, 3.6dvh, 22px);
-      height: clamp(18px, 3.6dvh, 22px);
+      width: clamp(16px, 4.6vw, 20px);
+      height: clamp(16px, 4.6vw, 20px);
     }
     span {
       display: none;
     }
   }
   .entidad-campus img {
-    max-width: clamp(42px, 11vw, 58px);
-    max-height: clamp(34px, 5.8dvh, 48px);
+    max-width: clamp(34px, 10vw, 46px);
+    max-height: clamp(30px, 5.2dvh, 42px);
   }
 }
