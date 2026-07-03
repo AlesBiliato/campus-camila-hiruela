@@ -19,7 +19,8 @@
   backdrop-filter: blur(8px);
 }
 
-.franja-contacto-campus-index {
+.franja-contacto-campus-index,
+.franja-contacto-campus-interna {
   display: grid;
   grid-template-columns: minmax(140px, 180px) 1fr minmax(140px, 180px);
   align-items: center;
@@ -77,31 +78,139 @@
 
 /* Responsive franja de contacto - movil */
 
+
+/* Ajuste desktop para mantener cuatro botones de contacto en una linea */
+@media (min-width: 1025px) {
+  .franja-contacto-campus {
+    margin: clamp(8px, 1.5vh, 16px) auto clamp(6px, 1vh, 10px);
+    padding: clamp(10px, 1.6vh, 16px) 20px;
+    gap: clamp(10px, 1.6vh, 18px);
+  }
+
+  .franja-contacto-campus-index,
+  .franja-contacto-campus-interna {
+    column-gap: clamp(10px, 1.2vw, 18px);
+  }
+
+  .grupo-contacto-campus,
+  .franja-contacto-campus-index .grupo-contacto-campus,
+  .franja-contacto-campus-interna .grupo-contacto-campus {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(10px, 1.6vh, 18px);
+    width: 100%;
+    min-width: 0;
+  }
+
+  .item-contacto-campus,
+  .franja-contacto-campus-index .item-contacto-campus,
+  .franja-contacto-campus-interna .item-contacto-campus {
+    flex: 0 1 auto;
+    padding: clamp(7px, 1.2vh, 10px) clamp(12px, 1.2vw, 16px);
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  .item-contacto-campus span,
+  .franja-contacto-campus-index .item-contacto-campus span,
+  .franja-contacto-campus-interna .item-contacto-campus span {
+    font-size: clamp(14px, 1.25vw, 16px);
+  }
+
+  .entidad-campus img {
+    max-height: clamp(46px, 8vh, 74px);
+  }
+
+  .item-contacto-campus img,
+  .franja-contacto-campus-index .item-contacto-campus img,
+  .franja-contacto-campus-interna .item-contacto-campus img {
+    width: 22px;
+    height: 22px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .franja-contacto-campus {
+    margin: clamp(6px, 1dvh, 12px) auto clamp(5px, 0.8dvh, 8px);
+    padding: clamp(8px, 1.2dvh, 12px) 16px;
+    gap: clamp(8px, 1.2dvh, 14px);
+  }
+
+  .franja-contacto-campus-index,
+  .franja-contacto-campus-interna {
+    column-gap: clamp(8px, 1vw, 14px);
+  }
+
+  .grupo-contacto-campus,
+  .franja-contacto-campus-index .grupo-contacto-campus,
+  .franja-contacto-campus-interna .grupo-contacto-campus {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(8px, 1.2dvh, 14px);
+    width: 100%;
+    min-width: 0;
+  }
+
+  .item-contacto-campus,
+  .franja-contacto-campus-index .item-contacto-campus,
+  .franja-contacto-campus-interna .item-contacto-campus {
+    flex: 0 1 auto;
+    padding: clamp(7px, 1.1dvh, 9px) 12px;
+    gap: 8px;
+    white-space: nowrap;
+  }
+
+  .item-contacto-campus span,
+  .franja-contacto-campus-index .item-contacto-campus span,
+  .franja-contacto-campus-interna .item-contacto-campus span {
+    font-size: clamp(13px, 1.8dvh, 15px);
+  }
+
+  .entidad-campus img {
+    max-height: clamp(42px, 6.5dvh, 64px);
+  }
+
+  .item-contacto-campus img,
+  .franja-contacto-campus-index .item-contacto-campus img,
+  .franja-contacto-campus-interna .item-contacto-campus img {
+    width: 22px;
+    height: 22px;
+  }
+}
 @media (max-width: 767px) {
   .franja-contacto-campus {
     width: 95%;
-    padding: 1vw;
-    gap: 1vw;
-    margin: 1vw auto;
+    padding: clamp(5px, 0.9dvh, 8px);
+    gap: clamp(5px, 1vw, 8px);
+    margin: clamp(4px, 0.8dvh, 8px) auto;
     flex-wrap: nowrap;
   }
-  .franja-contacto-campus-index {
+  .franja-contacto-campus-index,
+  .franja-contacto-campus-interna {
     grid-template-columns: 1fr 2fr 1fr;
   }
   .grupo-contacto-campus {
-    gap: 2vw;
+    gap: clamp(5px, 1vw, 8px);
     width: 100%;
     justify-content: center;
   }
   .item-contacto-campus {
     justify-content: center;
-    padding: 2.5vw;
+    padding: clamp(7px, 1.4dvh, 10px);
     border-radius: 12px;
+    img {
+      width: clamp(18px, 3.6dvh, 22px);
+      height: clamp(18px, 3.6dvh, 22px);
+    }
     span {
       display: none;
     }
   }
   .entidad-campus img {
-    max-width: 12vw;
+    max-width: clamp(42px, 11vw, 58px);
+    max-height: clamp(34px, 5.8dvh, 48px);
   }
 }
