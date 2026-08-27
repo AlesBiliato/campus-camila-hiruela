@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fotos del evento | Campus Camila Hiruela</title>
+  <meta name="description" content="Revive algunos de los momentos del Campus Camila Hiruela a través de sus fotos.">
+  <link rel="canonical" href="https://campuscamilahiruela.com/galeria.html">
+  <meta name="theme-color" content="#032652">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="pagina-galeria">
+  <header class="cabecera-principal">
+    <div class="header-izquierda">
+      <section class="logo-campus">
+        <img src="img/logo-sin-fondo-sin-letra.PNG" alt="Logo del Campus Camila Hiruela">
+      </section>
+    </div>
+
+    <div class="header-centro">
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="inicio-nav" aria-expanded="false">☰</button>
+      <nav class="inicio-nav" id="inicio-nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="informacion.html">Información</a></li>
+          <li><a href="galeria.html" aria-current="page">Galería</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="header-derecha" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="galeria-campus" aria-labelledby="titulo-galeria-campus">
+      <div class="encabezado-galeria-campus">
+        <p class="etiqueta-galeria-campus">Momentos que quedan</p>
+        <h1 id="titulo-galeria-campus">Fotos del evento</h1>
+      </div>
+
+      <div class="grid-galeria-campus" id="grid-galeria-campus" aria-live="polite"></div>
+    </section>
+
+    <div class="visor-galeria-campus" id="visor-galeria-campus" role="dialog" aria-modal="true" aria-labelledby="visor-titulo" hidden>
+      <div class="visor-panel-galeria-campus">
+        <button class="visor-cerrar-galeria-campus" id="visor-cerrar" type="button" aria-label="Cerrar foto ampliada">×</button>
+        <button class="visor-control-galeria-campus visor-anterior" id="visor-anterior" type="button" aria-label="Foto anterior">‹</button>
+        <figure>
+          <img id="visor-imagen" src="" alt="">
+          <figcaption>
+            <span id="visor-contador"></span>
+            <a class="boton-descargar-foto" id="visor-descargar" href="" download>Descargar foto ↓</a>
+          </figcaption>
+        </figure>
+        <button class="visor-control-galeria-campus visor-siguiente" id="visor-siguiente" type="button" aria-label="Foto siguiente">›</button>
+      </div>
+    </div>
+
+    <p class="aviso-privacidad-galeria">
+      Las imágenes de esta galería han sido tomadas y publicadas con la autorización correspondiente para su uso en los medios oficiales del Campus Camila Hiruela.
+    </p>
+
+    <section class="franja-contacto-campus franja-contacto-campus-interna" aria-label="Canales de contacto y entidades">
+      <div class="entidad-campus entidad-campus-izquierda">
+        <img src="img/sociedad-española.png" alt="Sociedad Española" loading="lazy" decoding="async">
+      </div>
+      <div class="grupo-contacto-campus">
+        <a href="https://www.instagram.com/campuscamilahiruela/" target="_blank" rel="noopener noreferrer" class="item-contacto-campus" aria-label="Abrir Instagram del Campus Camila Hiruela">
+          <img src="img/instagram.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <span>Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@campuscamilahiruela" target="_blank" rel="noopener noreferrer" class="item-contacto-campus" aria-label="Abrir TikTok del Campus Camila Hiruela">
+          <img src="img/tiktok.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <span>TikTok</span>
+        </a>
+        <a href="https://wa.me/5493886144361" target="_blank" rel="noopener noreferrer" class="item-contacto-campus" aria-label="Escribir por WhatsApp al Campus Camila Hiruela">
+          <img src="img/whatsapp.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <span>WhatsApp</span>
+        </a>
+        <a href="https://maps.app.goo.gl/W2k1eMbJ82bi6H7UA?g_st=iw" target="_blank" rel="noopener noreferrer" class="item-contacto-campus" aria-label="Abrir ubicación del Campus Camila Hiruela en Google Maps">
+          <img src="img/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <span>Ubicación</span>
+        </a>
+      </div>
+      <div class="entidad-campus entidad-campus-derecha">
+        <img src="img/municipalidad-jujuy.PNG" alt="Municipalidad de Jujuy" loading="lazy" decoding="async">
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/galeria.js"></script>
+</body>
+</html>

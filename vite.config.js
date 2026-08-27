@@ -9,6 +9,7 @@ export default defineConfig({
         quienesSomos: resolve(__dirname, "quienes-somos.html"),
         informacion: resolve(__dirname, "informacion.html"),
         inscripcion: resolve(__dirname, "inscripcion.html"),
+        galeria: resolve(__dirname, "galeria.html"),
         notFound: resolve(__dirname, "404.html")
       }
     }
