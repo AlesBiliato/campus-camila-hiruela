@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /* ==========================================================
     INDICE DE EDICION
     01. Base general
@@ -314,6 +315,77 @@ select {
   .entidad-campus img {
     max-width: clamp(34px, 10vw, 46px);
     max-height: clamp(30px, 5.2dvh, 42px);
+  }
+}
+/* ==========================================================
+   03. FIRMA ALES BILIATO
+   Logo externo situado a la izquierda de la franja de contacto.
+   ========================================================== */
+.pie-campus {
+  width: min(1400px, 100% - 32px);
+  margin: 22px auto 10px;
+  display: grid;
+  grid-template-columns: clamp(160px, 16vw, 210px) minmax(0, 1040px) clamp(160px, 16vw, 210px);
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 1.4vw, 18px);
+}
+
+.pie-campus .franja-contacto-campus {
+  width: 100%;
+  margin: 0;
+}
+
+.firma-ales-biliato {
+  width: 100%;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.firma-ales-biliato__logo {
+  display: block;
+  width: 100%;
+  max-width: 210px;
+  height: auto;
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.firma-ales-biliato:hover .firma-ales-biliato__logo {
+  opacity: 0.78;
+  transform: translateY(-1px);
+}
+
+.firma-ales-biliato:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .pie-campus {
+    width: min(100% - 20px, 1200px);
+    margin: clamp(6px, 1dvh, 12px) auto clamp(5px, 0.8dvh, 8px);
+    grid-template-columns: clamp(115px, 15vw, 155px) minmax(0, 1fr) clamp(115px, 15vw, 155px);
+    gap: 8px;
+  }
+  .firma-ales-biliato__logo {
+    max-width: 150px;
+  }
+}
+/* Móvil */
+@media (max-width: 767px) {
+  .pie-campus {
+    width: min(100% - 12px, 1040px);
+    margin: clamp(4px, 0.8dvh, 8px) auto;
+    grid-template-columns: clamp(90px, 26vw, 110px) minmax(0, 1fr);
+    gap: 6px;
+  }
+  .firma-ales-biliato__logo {
+    max-width: 110px;
   }
 }
 /* ==========================================================
