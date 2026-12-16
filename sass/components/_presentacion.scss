@@ -1,0 +1,40 @@
+/* ==========================================================
+    PRESENTACION DE INICIO
+    Logo y frase en el centro antes de descubrir la pagina.
+    La clase la pone public/presentacion.js.
+   ========================================================== */
+
+// El mismo fondo que body, para que no cambie al destapar
+@mixin fondo-web {
+  background-color: var(--color-fondo);
+  background-image: url("../img/topography.svg"), linear-gradient(to right, var(--color-fondo), var(--color-marca));
+  background-repeat: repeat, no-repeat;
+  background-size: auto, cover;
+}
+
+/* Tapa la pagina desde el primer momento */
+html.presentacion::before {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  content: "";
+  @include fondo-web;
+}
+
+.presentacion-capa {
+  position: fixed;
+  inset: 0;
+  z-index: 101;
+  overflow: hidden;
+  color: var(--color-texto);
+  @include fondo-web;
+}
+
+/* Copias del logo y de las lineas de la frase */
+.presentacion-capa > * {
+  position: absolute;
+  max-width: none;
+  margin: 0;
+  white-space: nowrap;
+  transform-origin: top left;
+}

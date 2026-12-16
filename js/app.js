@@ -1,3 +1,5 @@
+import "./presentacion.js";
+
 const diasElemento = document.getElementById("dias");
 const horasElemento = document.getElementById("horas");
 const minutosElemento = document.getElementById("minutos");
