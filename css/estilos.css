@@ -165,6 +165,7 @@ select {
   }
   .franja-contacto-campus-index,
   .franja-contacto-campus-interna {
+    grid-template-columns: auto minmax(0, 1fr) auto;
     column-gap: clamp(10px, 1.2vw, 18px);
   }
   .grupo-contacto-campus,
@@ -199,6 +200,17 @@ select {
   .franja-contacto-campus-interna .item-contacto-campus img {
     width: 22px;
     height: 22px;
+  }
+}
+@media (min-width: 1025px) and (max-width: 1279px) {
+  .pie-campus .franja-contacto-campus {
+    padding-inline: 8px;
+  }
+  .franja-contacto-campus .grupo-contacto-campus {
+    gap: 8px;
+  }
+  .franja-contacto-campus .grupo-contacto-campus .item-contacto-campus {
+    padding-inline: 4px;
   }
 }
 @media (min-width: 768px) and (max-width: 1024px) {

@@ -90,6 +90,8 @@
 
   .franja-contacto-campus-index,
   .franja-contacto-campus-interna {
+    // Los escudos ocupan solo su ancho; el resto queda para los enlaces
+    grid-template-columns: auto minmax(0, 1fr) auto;
     column-gap: clamp(10px, 1.2vw, 18px);
   }
 
@@ -129,6 +131,20 @@
   .franja-contacto-campus-interna .item-contacto-campus img {
     width: 22px;
     height: 22px;
+  }
+}
+// Escritorio estrecho: menos aire entre enlaces para que no pisen los escudos
+@media (min-width: 1025px) and (max-width: 1279px) {
+  .pie-campus .franja-contacto-campus {
+    padding-inline: 8px;
+  }
+
+  .franja-contacto-campus .grupo-contacto-campus {
+    gap: 8px;
+  }
+
+  .franja-contacto-campus .grupo-contacto-campus .item-contacto-campus {
+    padding-inline: 4px;
   }
 }
 @media (min-width: 768px) and (max-width: 1024px) {
