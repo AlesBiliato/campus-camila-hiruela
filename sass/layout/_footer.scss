@@ -309,6 +309,26 @@
   gap: clamp(10px, 1.4vw, 18px);
 }
 
+// Linea de separacion del pie, de lado a lado
+.pie-campus {
+  position: relative;
+  padding-top: 8px;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100vw;
+    border-top: 2px solid var(--color-marca-claro);
+    transform: translateX(-50%);
+  }
+}
+
+body {
+  overflow-x: clip;
+}
+
 .pie-campus .franja-contacto-campus {
   width: 100%;
   margin: 0;

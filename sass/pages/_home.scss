@@ -12,16 +12,6 @@
   justify-content: center;
   align-items: center;
   text-align: center;
-  &::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background-color: rgb(3 38 82 / 0.25);
-    z-index: 1;
-    pointer-events: none;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-  }
 }
 
 .video-fondo {
@@ -32,14 +22,13 @@
   object-fit: cover;
   object-position: center 30%;
   z-index: 0;
-  opacity: 0.9;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
 }
 
 .contenido-video {
   position: relative;
   z-index: 2;
+  // Sombra para leer sobre el video sin taparlo (se hereda en titulos y frase)
+  text-shadow: 0 1px 3px var(--color-fondo), 0 0 8px var(--color-fondo), 0 0 16px rgb(3 38 82 / 0.8);
   color: var(--color-texto);
   padding: 20px;
   display: flex;
@@ -68,6 +57,7 @@
 }
 
 .boton-fotos-evento {
+  text-shadow: none;
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -285,17 +275,10 @@
   }
   .video-inicio {
     min-height: 70vh;
-    &::before {
-      inset: -2px;
-      -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-      mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-    }
   }
   .video-fondo {
     width: 100%;
     height: 100%;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 85%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 85%, transparent 100%);
   }
   .contenido-video {
     max-width: 640px;
@@ -390,9 +373,6 @@
   .video-inicio {
     min-height: 72vh;
     padding: 0;
-    &::before {
-      background-color: rgb(3 38 82 / 0.35);
-    }
   }
   .video-fondo {
     object-position: center;
@@ -435,4 +415,9 @@
       min-height: clamp(360px, 100dvh, 560px);
     }
   }
+}
+
+// En Inicio el video llega hasta la linea del pie, sin hueco
+.pagina-inicio .pie-campus {
+  margin-top: 0;
 }

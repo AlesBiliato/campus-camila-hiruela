@@ -358,6 +358,24 @@ select {
   gap: clamp(10px, 1.4vw, 18px);
 }
 
+.pie-campus {
+  position: relative;
+  padding-top: 8px;
+}
+.pie-campus::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 100vw;
+  border-top: 2px solid var(--color-marca-claro);
+  transform: translateX(-50%);
+}
+
+body {
+  overflow-x: clip;
+}
+
 .pie-campus .franja-contacto-campus {
   width: 100%;
   margin: 0;
@@ -426,6 +444,7 @@ select {
   padding: clamp(8px, 1.2vh, 18px) 2vw;
   box-sizing: border-box;
   gap: 1vw;
+  border-bottom: 2px solid var(--color-marca-claro);
 }
 
 .header-izquierda,
@@ -884,16 +903,6 @@ html.presentacion::before {
   align-items: center;
   text-align: center;
 }
-.video-inicio::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-color: rgba(3, 38, 82, 0.25);
-  z-index: 1;
-  pointer-events: none;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-}
 
 .video-fondo {
   position: absolute;
@@ -903,14 +912,12 @@ html.presentacion::before {
   object-fit: cover;
   object-position: center 30%;
   z-index: 0;
-  opacity: 0.9;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-  mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
 }
 
 .contenido-video {
   position: relative;
   z-index: 2;
+  text-shadow: 0 1px 3px var(--color-fondo), 0 0 8px var(--color-fondo), 0 0 16px rgba(3, 38, 82, 0.8);
   color: var(--color-texto);
   padding: 20px;
   display: flex;
@@ -939,6 +946,7 @@ html.presentacion::before {
 }
 
 .boton-fotos-evento {
+  text-shadow: none;
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -1305,16 +1313,9 @@ html.presentacion::before {
   .video-inicio {
     min-height: 70vh;
   }
-  .video-inicio::before {
-    inset: -2px;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
-  }
   .video-fondo {
     width: 100%;
     height: 100%;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 85%, transparent 100%);
-    mask-image: linear-gradient(to bottom, transparent 0%, black 8%, black 85%, transparent 100%);
   }
   .contenido-video {
     max-width: 640px;
@@ -1408,9 +1409,6 @@ html.presentacion::before {
     min-height: 72vh;
     padding: 0;
   }
-  .video-inicio::before {
-    background-color: rgba(3, 38, 82, 0.35);
-  }
   .video-fondo {
     object-position: center;
   }
@@ -1451,6 +1449,10 @@ html.presentacion::before {
     min-height: clamp(360px, 100dvh, 560px);
   }
 }
+.pagina-inicio .pie-campus {
+  margin-top: 0;
+}
+
 /* ==========================================================
     07. PAGINA DE INFORMACION
     Fecha, lugar, beneficios, promociones y cierre de la pagina.

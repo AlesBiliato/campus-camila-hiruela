@@ -51,3 +51,13 @@ if (menuToggle && inicioNav) {
     menuToggle.setAttribute("aria-label", menuAbierto ? "Cerrar menú" : "Abrir menú");
   });
 }
+
+// Video de Inicio a camara lenta: 1 es la velocidad normal
+const VELOCIDAD_VIDEO = 0.7;
+const videoFondo = document.querySelector(".video-fondo");
+
+if (videoFondo) {
+  // defaultPlaybackRate la mantiene si el navegador vuelve a cargar el video
+  videoFondo.defaultPlaybackRate = VELOCIDAD_VIDEO;
+  videoFondo.playbackRate = VELOCIDAD_VIDEO;
+}
