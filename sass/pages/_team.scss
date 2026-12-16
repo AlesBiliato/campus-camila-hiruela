@@ -6,7 +6,7 @@
 .equipo {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(10px, 1.2vw, 20px);
+  gap: var(--espacio-s);
   width: min(1400px, calc(100% - 32px));
   margin: 0 auto;
   article {
@@ -15,12 +15,12 @@
     width: 100%;
     min-width: 0;
     background-color: var(--color-superficie);
-    padding: clamp(4px, 0.8vw, 8px);
+    padding: var(--espacio-m) var(--espacio-xs);
     border-radius: 10px;
     box-sizing: border-box;
     color: var(--color-texto);
     h3 {
-      margin: 8px 0;
+      margin: var(--espacio-xs) 0;
       font-family: var(--letra-titulos);
       font-weight: 400;
       font-size: var(--texto-titulo);
@@ -44,7 +44,7 @@
 }
 
 .contenedor-equipo {
-  margin: clamp(18px, 2vw, 32px) 0;
+  margin: var(--espacio-l) 0;
   text-align: center;
 }
 
@@ -53,7 +53,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: clamp(4px, 0.6vw, 8px) 0;
+  margin: var(--espacio-xs) 0;
   font-family: var(--letra-titulos);
   font-size: var(--texto-subtitulo);
   letter-spacing: 0.03em;
@@ -66,7 +66,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: clamp(4px, 0.6vw, 8px) 0;
+  margin: var(--espacio-xs) 0;
   font-size: var(--texto-normal);
   line-height: 1.45;
   font-weight: 700;
@@ -79,26 +79,27 @@
 }
 
 .bio-equipo + .bio-equipo {
-  margin-top: 0.75em;
+  margin-top: var(--espacio-s);
 }
 
 .presentacion-equipo {
   max-width: 90%;
   margin: auto;
-  padding: 0 20px;
+  padding: 0 var(--espacio-s);
   h1 {
     font-family: var(--letra-titulos);
     font-size: var(--texto-titular);
     text-transform: uppercase;
     text-align: center;
     color: var(--color-texto);
-    margin: 0;
+    margin: 0 0 var(--espacio-s);
   }
   p {
     font-size: var(--texto-subtitulo);
     text-align: center;
     color: var(--color-texto);
-    margin: 0;
+    margin: 0 auto;
+    max-width: var(--ancho-texto);
     line-height: 1.5;
   }
 }
@@ -111,22 +112,22 @@
 
 @media (min-width: 768px) and (max-width: 1199px) {
   .presentacion-equipo {
-    padding: 1vw;
+    padding: var(--espacio-xs);
     h1 {
       font-size: var(--texto-titular);
-      margin: 1vw 0;
+      margin: 0 0 var(--espacio-s);
     }
     p {
       font-size: var(--texto-subtitulo);
-      margin: 1vw 3vw;
+      margin: 0 auto;
     }
   }
   .contenedor-equipo {
-    margin: 2vw 0;
+    margin: var(--espacio-m) 0;
   }
   .equipo {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
+    gap: var(--espacio-s);
     width: min(980px, calc(100% - 24px));
     article {
       display: flex;
@@ -145,7 +146,7 @@
 
 @media (max-width: 767px) {
   .presentacion-equipo {
-    padding: clamp(4px, 0.8vw, 8px);
+    padding: var(--espacio-xs);
     h1 {
       font-size: var(--texto-titular);
       line-height: 1.1;
@@ -156,14 +157,14 @@
     }
   }
   .contenedor-equipo {
-    padding: 1vw;
+    padding: var(--espacio-xs);
   }
   .equipo {
     gap: 0;
     grid-template-columns: 1fr;
     grid-auto-rows: 1fr;
     width: min(640px, calc(100% - 24px));
-    padding: 1vw 2vw 2.5rem;
+    padding: var(--espacio-xs) var(--espacio-xs) var(--espacio-l);
     article {
       display: flex;
       flex-direction: column;
@@ -171,11 +172,11 @@
       width: 100%;
       min-height: auto;
       gap: 0;
-      padding: 1.25rem 1rem 1.4rem;
-      margin-bottom: 2.2rem;
+      padding: var(--espacio-m) var(--espacio-s);
+      margin-bottom: var(--espacio-l);
       h3 {
         font-size: var(--texto-titulo);
-        margin: 0 0 0.85rem;
+        margin: 0 0 var(--espacio-s);
         line-height: 1.15;
       }
       img {
@@ -185,11 +186,11 @@
         object-position: center;
         border-radius: 8px;
         border: 2px solid var(--color-fondo);
-        margin: 0 auto 0.8rem;
+        margin: 0 auto var(--espacio-s);
       }
     }
     article:last-child {
-      margin-bottom: 2rem;
+      margin-bottom: var(--espacio-l);
     }
   }
   .rol-equipo {
@@ -198,7 +199,7 @@
     align-items: center;
     justify-content: center;
     font-size: var(--texto-subtitulo);
-    margin: 0 0 0.9rem;
+    margin: 0 0 var(--espacio-s);
     line-height: 1.25;
   }
   .frase-equipo {
@@ -207,11 +208,11 @@
     align-items: center;
     justify-content: center;
     font-size: var(--texto-normal);
-    margin: 0 0 0.85rem;
+    margin: 0 0 var(--espacio-s);
     line-height: 1.45;
   }
   .bio-equipo {
-    margin: 0 0 0.85rem;
+    margin: 0 0 var(--espacio-s);
     font-size: var(--texto-normal);
     line-height: 1.55;
   }
@@ -222,5 +223,13 @@
 
   .equipo article .bio-equipo:last-child {
     margin-bottom: 0;
+  }
+}
+
+
+// Cuatro columnas estrechas: nombre algo menor para que quepa en una linea
+@media (min-width: 1200px) and (max-width: 1279px) {
+  .equipo article h3 {
+    font-size: var(--texto-subtitulo);
   }
 }

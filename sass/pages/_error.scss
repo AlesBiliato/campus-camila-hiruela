@@ -8,7 +8,7 @@ body.pagina-error {
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
-  padding: 24px;
+  padding: var(--espacio-m);
   background-image: url("../img/topography.svg"), linear-gradient(to right, var(--color-fondo), var(--color-marca));
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
@@ -18,7 +18,7 @@ body.pagina-error {
 .pagina-404 {
   width: min(720px, 100%);
   margin: auto 0;
-  padding: 36px 28px;
+  padding: var(--espacio-l);
   text-align: center;
   background: rgb(3 38 82 / 0.42);
   border: 2px solid rgb(245 249 255 / 0.24);
@@ -30,12 +30,12 @@ body.pagina-error {
     max-width: 100%;
     height: auto;
     display: block;
-    margin: 0 auto 20px;
+    margin: 0 auto var(--espacio-m);
   }
 }
 
 .etiqueta-error {
-  margin: 0 0 12px;
+  margin: 0 0 var(--espacio-xs);
   font-size: var(--texto-normal);
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -44,7 +44,7 @@ body.pagina-error {
 }
 
 .pagina-error h1 {
-  margin: 0 0 16px;
+  margin: 0 0 var(--espacio-s);
   font-family: var(--letra-titulos);
   font-size: var(--texto-titular);
   font-weight: 400;
@@ -54,20 +54,20 @@ body.pagina-error {
 
 .pagina-error p {
   max-width: 560px;
-  margin: 0 auto 14px;
+  margin: 0 auto var(--espacio-s);
   font-size: var(--texto-subtitulo);
   line-height: 1.5;
 }
 
 .texto-secundario {
-  margin-bottom: 28px;
+  margin-bottom: var(--espacio-l);
   font-size: var(--texto-normal);
   opacity: 0.92;
 }
 
 .boton-volver {
   display: inline-block;
-  padding: 14px 28px;
+  padding: var(--espacio-s) var(--espacio-l);
   border-radius: 10px;
   border: 2px solid var(--color-accion);
   background-color: var(--color-accion);
@@ -90,14 +90,14 @@ body.pagina-error {
 
 @media (max-width: 767px) {
   body.pagina-error {
-    padding: 18px;
+    padding: var(--espacio-s);
   }
   .pagina-404 {
-    padding: 28px 20px;
+    padding: var(--espacio-l) var(--espacio-s);
     border-radius: 18px;
     img {
       width: 92px;
-      margin-bottom: 16px;
+      margin-bottom: var(--espacio-s);
     }
   }
   .pagina-error p {
@@ -105,10 +105,10 @@ body.pagina-error {
   }
   .texto-secundario {
     font-size: var(--texto-normal);
-    margin-bottom: 24px;
+    margin-bottom: var(--espacio-m);
   }
   .boton-volver {
     font-size: var(--texto-subtitulo);
-    padding: 12px 22px;
+    padding: var(--espacio-s) var(--espacio-m);
   }
 }

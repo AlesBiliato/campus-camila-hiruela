@@ -28,6 +28,14 @@
   --texto-subtitulo: 20px;
   --texto-normal: 17px;
   --texto-pequeno: 14px;
+
+  --espacio-xs: 8px;
+  --espacio-s: 16px;
+  --espacio-m: 24px;
+  --espacio-l: 32px;
+  --espacio-xl: 64px;
+  --espacio-xxl: 96px;
+  --ancho-texto: 65ch;
 }
 
 // Movil, tambien girado (pantallas muy bajas)
@@ -37,6 +45,8 @@
     --texto-titulo: 28px;
     --texto-subtitulo: 18px;
     --texto-normal: 16px;
+    --espacio-xl: 32px;
+    --espacio-xxl: 48px;
   }
 }
 
