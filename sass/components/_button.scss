@@ -6,10 +6,10 @@
 .boton-inscripcion {
   display: inline-block;
   font-family: "Anton", sans-serif;
-  background-color: rgb(0, 84, 166);
-  color: white;
+  background-color: var(--color-marca);
+  color: var(--color-texto);
   text-decoration: none;
-  border: 2px solid white;
+  border: 2px solid var(--color-texto);
   transition: 0.2s ease;
   position: relative;
   overflow: hidden;
@@ -19,14 +19,14 @@
   font-weight: 400;
   letter-spacing: 0.08em;
   margin-top: 0;
-  background: linear-gradient(135deg, #0068c9, #00448f);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32), 0 0 24px rgba(62, 187, 255, 0.28);
+  background: linear-gradient(135deg, var(--color-marca), var(--color-marca));
+  box-shadow: 0 14px 32px rgb(3 38 82 / 0.32), 0 0 24px rgb(114 216 255 / 0.28);
   transform: translateZ(0);
   animation: pulso-cta 2.4s ease-in-out infinite;
   &:hover {
-    background-color: white;
-    color: rgb(0, 84, 166);
-    border-color: rgb(0, 84, 166);
+    background-color: var(--color-texto);
+    color: var(--color-marca);
+    border-color: var(--color-marca);
   }
   &::after {
     content: "";
@@ -35,13 +35,13 @@
     left: -75%;
     width: 50%;
     height: 100%;
-    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+    background: linear-gradient(120deg, transparent, rgb(245 249 255 / 0.38), transparent);
     transform: skewX(-20deg);
     animation: brillo-cta 3.6s ease-in-out infinite;
   }
   &:hover {
-    background: linear-gradient(135deg, #ffffff, #dff3ff);
-    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.38), 0 0 30px rgba(62, 187, 255, 0.42);
+    background: linear-gradient(135deg, var(--color-texto), var(--color-texto));
+    box-shadow: 0 18px 38px rgb(3 38 82 / 0.38), 0 0 30px rgb(114 216 255 / 0.42);
     transform: translateY(-2px);
   }
   &:hover::after {
@@ -51,10 +51,10 @@
 
 @keyframes pulso-cta {
   0%, 100% {
-    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32), 0 0 24px rgba(62, 187, 255, 0.28);
+    box-shadow: 0 14px 32px rgb(3 38 82 / 0.32), 0 0 24px rgb(114 216 255 / 0.28);
   }
   50% {
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.36), 0 0 34px rgba(62, 187, 255, 0.46);
+    box-shadow: 0 16px 36px rgb(3 38 82 / 0.36), 0 0 34px rgb(114 216 255 / 0.46);
   }
 }
 

@@ -15,7 +15,7 @@
   font-size: 18px;
   font-weight: 400;
   letter-spacing: 0.08em;
-  color: white;
+  color: var(--color-texto);
   opacity: 0.88;
   font-style: normal;
 }
@@ -31,8 +31,8 @@
 .item-contador {
   min-width: 80px;
   padding: 12px 10px;
-  background-color: rgb(3, 38, 82);
-  border: 2px solid white;
+  background-color: var(--color-fondo);
+  border: 2px solid var(--color-texto);
   border-radius: 10px;
   box-sizing: border-box;
   span {
@@ -43,13 +43,13 @@
     letter-spacing: 0.12em;
     padding-left: 0.12em;
     margin-bottom: 6px;
-    color: white;
+    color: var(--color-texto);
   }
   p {
     margin: 0;
     font-size: 15px;
     line-height: 1.2;
-    color: white;
+    color: var(--color-texto);
     font-style: normal;
   }
 }

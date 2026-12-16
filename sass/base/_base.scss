@@ -6,6 +6,21 @@
 
 @use "../abstracts" as *;
 
+:root {
+  --color-fondo: #032652;
+  --color-superficie: #0a3566;
+  --color-texto: #f5f9ff;
+  --color-texto-suave: #c9dcf2;
+  --color-borde: rgb(245 249 255 / 0.35);
+  --color-marca: #0054a6;
+  --color-marca-claro: #1d8fd6; /* solo decorativo: sin texto normal encima */
+  --color-accion: #72d8ff;      /* con texto --color-fondo */
+  --color-accion-hover: #f5f9ff;
+  --color-exito: #2f9e6b;
+  --color-error: #d64545;
+  --color-atencion: #e6a817;
+}
+
 html,
 body {
   min-height: 100%;
@@ -21,7 +36,7 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background-image: url("../img/topography.svg"), linear-gradient(to right, rgba($color-blue-dark, 0.94), $color-blue-light);
+  background-image: url("../img/topography.svg"), linear-gradient(to right, var(--color-fondo), var(--color-marca));
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
   background-attachment: scroll, fixed;

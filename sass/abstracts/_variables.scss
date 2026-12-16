@@ -1,14 +1,14 @@
 $font-title: "Anton", sans-serif;
 $font-text: "Lato", sans-serif;
 
-$color-blue-dark: rgb(3, 38, 82);
-$color-blue-cta: rgb(0, 84, 166);
-$color-blue-light: #1d8fd6;
-$color-white: white;
-$color-black: black;
+$color-blue-dark: var(--color-fondo);
+$color-blue-cta: var(--color-marca);
+$color-blue-light: var(--color-marca-claro);
+$color-white: var(--color-texto);
+$color-black: var(--color-fondo);
 
-$surface-white-12: rgba(255, 255, 255, 0.12);
-$border-white-35: rgba(255, 255, 255, 0.35);
+$surface-white-12: var(--color-superficie);
+$border-white-35: var(--color-borde);
 
 $radius-sm: 6px;
 

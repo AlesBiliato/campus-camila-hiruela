@@ -13,7 +13,7 @@
   align-items: center;
   gap: 18px;
   flex-wrap: wrap;
-  background: rgba(3, 38, 82, 0.28);
+  background: rgb(3 38 82 / 0.28);
   border-radius: 18px;
   backdrop-filter: blur(8px);
 }
@@ -40,12 +40,14 @@
   padding: 10px 16px;
   border-radius: 999px;
   text-decoration: none;
-  color: white;
+  color: var(--color-texto);
   transition: 0.2s ease;
   img {
     width: 22px;
     height: 22px;
     display: block;
+    // Los SVG cargados con <img> salen negros: se aclaran para que se vean
+    filter: brightness(0) invert(1);
   }
   span {
     font-family: "Lato", sans-serif;
@@ -54,10 +56,10 @@
     letter-spacing: 0.04em;
   }
   &:hover {
-    background-color: rgba(255, 255, 255, 0.16);
+    background-color: rgb(245 249 255 / 0.16);
   }
   &:focus-visible {
-    outline: 2px solid white;
+    outline: 2px solid var(--color-texto);
     outline-offset: 2px;
   }
 }
@@ -321,7 +323,7 @@
 }
 
 .firma-ales-biliato:focus-visible {
-  outline: 2px solid white;
+  outline: 2px solid var(--color-texto);
   outline-offset: 4px;
   border-radius: 8px;
 }
