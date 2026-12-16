@@ -14,7 +14,7 @@
   position: relative;
   overflow: hidden;
   padding: 14px 30px;
-  border-radius: 8px;
+  border-radius: var(--radio-boton);
   font-size: var(--texto-subtitulo);
   font-weight: 400;
   letter-spacing: 0.08em;

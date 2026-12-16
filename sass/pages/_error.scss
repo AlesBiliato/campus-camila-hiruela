@@ -20,9 +20,9 @@ body.pagina-error {
   margin: auto 0;
   padding: var(--espacio-l);
   text-align: center;
-  background: rgb(3 38 82 / 0.42);
+  background: var(--color-superficie);
   border: 2px solid rgb(245 249 255 / 0.24);
-  border-radius: 22px;
+  border-radius: var(--radio);
   backdrop-filter: blur(8px);
   box-shadow: 0 22px 48px rgb(3 38 82 / 0.22);
   img {
@@ -67,8 +67,9 @@ body.pagina-error {
 
 .boton-volver {
   display: inline-block;
+  min-height: 44px;
   padding: var(--espacio-s) var(--espacio-l);
-  border-radius: 10px;
+  border-radius: var(--radio-boton);
   border: 2px solid var(--color-accion);
   background-color: var(--color-accion);
   color: var(--color-fondo);
@@ -94,7 +95,7 @@ body.pagina-error {
   }
   .pagina-404 {
     padding: var(--espacio-l) var(--espacio-s);
-    border-radius: 18px;
+    border-radius: var(--radio);
     img {
       width: 92px;
       margin-bottom: var(--espacio-s);

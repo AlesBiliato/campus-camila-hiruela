@@ -52,7 +52,7 @@
   margin: 0;
   overflow: hidden;
   border: 2px solid rgb(245 249 255 / .35);
-  border-radius: 18px;
+  border-radius: var(--radio);
   background: rgb(3 38 82 / .35);
   box-shadow: 0 14px 30px rgb(3 38 82 / .18);
   padding: 0;
@@ -105,21 +105,21 @@
   width: min(1100px, 100%);
   padding: var(--espacio-m);
   border: 1px solid rgb(245 249 255 / .3);
-  border-radius: 22px;
+  border-radius: var(--radio);
   background: var(--color-fondo);
   box-shadow: 0 24px 80px rgb(3 38 82 / .4);
 }
 .visor-panel-galeria-campus figure { grid-column: 2; margin: 0; min-width: 0; }
-.visor-panel-galeria-campus figure img { display: block; width: 100%; height: min(76dvh, 720px); object-fit: contain; border-radius: 12px; background: rgb(3 38 82 / .18); }
+.visor-panel-galeria-campus figure img { display: block; width: 100%; height: min(76dvh, 720px); object-fit: contain; border-radius: var(--radio); background: rgb(3 38 82 / .18); }
 .visor-panel-galeria-campus figcaption { display: flex; align-items: center; justify-content: space-between; gap: var(--espacio-s); margin-top: var(--espacio-s); color: var(--color-texto); font-size: var(--texto-pequeno); }
-.visor-cerrar-galeria-campus { position: absolute; top: 12px; right: 12px; z-index: 1; width: 40px; height: 40px; border: 1px solid rgb(245 249 255 / .5); border-radius: 50%; background: rgb(3 38 82 / .9); color: var(--color-texto); font-size: 30px; line-height: 1; cursor: pointer; }
+.visor-cerrar-galeria-campus { position: absolute; top: 12px; right: 12px; z-index: 1; width: 44px; height: 44px; border: 1px solid rgb(245 249 255 / .5); border-radius: 50%; background: rgb(3 38 82 / .9); color: var(--color-texto); font-size: 30px; line-height: 1; cursor: pointer; }
 .visor-control-galeria-campus { position: relative; display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 1px solid rgb(245 249 255 / .6); border-radius: 50%; background: rgb(245 249 255 / .12); color: transparent; font-size: 0; line-height: 1; cursor: pointer; }
 .visor-control-galeria-campus::before { content: ""; position: absolute; top: 50%; left: 50%; width: 18px; height: 22px; background: var(--color-texto); transform: translate(-50%, -50%); }
 .visor-control-galeria-campus::after { display: none; }
 .visor-anterior::before { clip-path: polygon(70% 0, 100% 0, 30% 50%, 100% 100%, 70% 100%, 0 50%); }
 .visor-siguiente::before { clip-path: polygon(30% 0, 100% 50%, 30% 100%, 0 100%, 70% 50%, 0 0); }
 .visor-control-galeria-campus:hover, .visor-control-galeria-campus:focus-visible, .visor-cerrar-galeria-campus:hover, .visor-cerrar-galeria-campus:focus-visible { background: var(--color-texto); color: var(--color-fondo); }
-.boton-descargar-foto { display: inline-flex; padding: var(--espacio-xs) var(--espacio-s); border: 1px solid rgb(245 249 255 / .55); border-radius: 999px; background: var(--color-accion); color: var(--color-fondo); font-size: var(--texto-pequeno); font-weight: 700; text-decoration: none; }
+.boton-descargar-foto { display: inline-flex; align-items: center; min-height: 44px; padding: var(--espacio-xs) var(--espacio-s); border: 1px solid rgb(245 249 255 / .55); border-radius: var(--radio-boton); background: var(--color-accion); color: var(--color-fondo); font-size: var(--texto-pequeno); font-weight: 700; text-decoration: none; }
 .boton-descargar-foto:hover, .boton-descargar-foto:focus-visible { background: var(--color-texto); }
 
 .aviso-privacidad-galeria {
@@ -165,7 +165,7 @@
   }
 
   .foto-galeria-campus {
-    border-radius: 12px;
+    border-radius: var(--radio);
   }
 
   .foto-galeria-campus figcaption {
@@ -174,7 +174,7 @@
   }
 
   .visor-galeria-campus { padding: var(--espacio-xs); }
-  .visor-panel-galeria-campus { grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--espacio-xs); padding: var(--espacio-s) var(--espacio-xs); border-radius: 16px; }
+  .visor-panel-galeria-campus { grid-template-columns: auto minmax(0, 1fr) auto; gap: var(--espacio-xs); padding: var(--espacio-s) var(--espacio-xs); border-radius: var(--radio); }
   .visor-panel-galeria-campus figure img { height: 65dvh; }
   .visor-control-galeria-campus { width: 32px; height: 32px; }
   .visor-control-galeria-campus::before { width: 14px; height: 18px; }

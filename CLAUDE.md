@@ -74,7 +74,7 @@ Método completo y checklist: `../../guia-diseno-web.md`.
   --espacio-xl: 64px;   /* 32px en móvil */
   --espacio-xxl: 96px;  /* 48px en móvil */
   --ancho-texto: 65ch;
-  --radio: 12px;        /* tarjetas */
+  --radio: 6px;        /* tarjetas */
   --radio-boton: 999px; /* botones en píldora */
 }
 ```

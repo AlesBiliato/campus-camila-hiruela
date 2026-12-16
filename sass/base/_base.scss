@@ -36,6 +36,8 @@
   --espacio-xl: 64px;
   --espacio-xxl: 96px;
   --ancho-texto: 65ch;
+  --radio: 6px;
+  --radio-boton: 999px;
 }
 
 // Movil, tambien girado (pantallas muy bajas)
@@ -81,6 +83,12 @@ body {
   background-repeat: repeat, no-repeat;
   background-size: auto, cover;
   background-attachment: scroll, fixed;
+}
+
+// Marco visible al moverse con el teclado, igual en toda la web
+:focus-visible {
+  outline: 2px solid var(--color-texto);
+  outline-offset: 2px;
 }
 
 *,

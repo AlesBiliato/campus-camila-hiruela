@@ -33,7 +33,7 @@
   padding: 12px 10px;
   background-color: var(--color-fondo);
   border: 2px solid var(--color-texto);
-  border-radius: 10px;
+  border-radius: var(--radio);
   box-sizing: border-box;
   span {
     display: block;

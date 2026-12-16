@@ -14,7 +14,7 @@
   gap: 18px;
   flex-wrap: wrap;
   background: rgb(3 38 82 / 0.28);
-  border-radius: 18px;
+  border-radius: var(--radio);
   backdrop-filter: blur(8px);
 }
 
@@ -38,7 +38,8 @@
   align-items: center;
   gap: 10px;
   padding: 10px 16px;
-  border-radius: 999px;
+  border-radius: var(--radio-boton);
+  min-height: 44px;
   text-decoration: none;
   color: var(--color-texto);
   transition: 0.2s ease;
@@ -228,7 +229,7 @@
     min-width: 0;
     justify-content: center;
     padding: 8px 0;
-    min-height: 40px;
+    min-height: 44px;
     gap: 0;
   }
 
@@ -277,7 +278,7 @@
     justify-content: center;
     padding: clamp(6px, 1.1dvh, 8px) 0;
     min-height: 44px;
-    border-radius: 12px;
+    border-radius: var(--radio-boton);
     img {
       width: clamp(16px, 4.6vw, 20px);
       height: clamp(16px, 4.6vw, 20px);
@@ -336,6 +337,7 @@ body {
 }
 
 .firma-ales-biliato {
+  min-height: 44px;
   width: 100%;
   justify-self: end;
   display: flex;
@@ -362,7 +364,7 @@ body {
 .firma-ales-biliato:focus-visible {
   outline: 2px solid var(--color-texto);
   outline-offset: 4px;
-  border-radius: 8px;
+  border-radius: var(--radio);
 }
 
 /* Tablet */
