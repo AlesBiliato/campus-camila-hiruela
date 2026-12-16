@@ -60,4 +60,14 @@ if (videoFondo) {
   // defaultPlaybackRate la mantiene si el navegador vuelve a cargar el video
   videoFondo.defaultPlaybackRate = VELOCIDAD_VIDEO;
   videoFondo.playbackRate = VELOCIDAD_VIDEO;
+
+  // Si el movil bloquea el arranque automatico (ahorro de bateria o de datos),
+  // el video empieza con el primer toque en la pantalla
+  const reproducirVideo = () => {
+    if (videoFondo.paused) videoFondo.play().catch(() => {});
+  };
+  videoFondo.muted = true;
+  reproducirVideo();
+  document.addEventListener("touchend", reproducirVideo, { passive: true });
+  document.addEventListener("click", reproducirVideo);
 }
