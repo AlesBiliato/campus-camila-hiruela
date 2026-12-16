@@ -57,6 +57,13 @@ body {
   font-size: var(--texto-normal);
 }
 
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 400;
+}
+
 html {
   scroll-behavior: smooth;
   overflow-y: auto;
@@ -2007,6 +2014,7 @@ html.presentacion::before {
 .equipo article h3 {
   margin: 8px 0;
   font-family: var(--letra-titulos);
+  font-weight: 400;
   font-size: var(--texto-titulo);
   text-transform: uppercase;
   letter-spacing: 0.02em;

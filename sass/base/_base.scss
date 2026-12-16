@@ -51,6 +51,14 @@ body {
   font-size: var(--texto-normal);
 }
 
+// Anton solo tiene un grosor: sin esto el navegador simula la negrita
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 400;
+}
+
 html {
   scroll-behavior: smooth;
   overflow-y: auto;
