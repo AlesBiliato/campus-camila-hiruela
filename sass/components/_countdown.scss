@@ -10,9 +10,9 @@
 }
 
 .texto-cuenta-regresiva {
-  font-family: "Anton", sans-serif;
+  font-family: var(--letra-titulos);
   margin: 0 0 12px 0;
-  font-size: 18px;
+  font-size: var(--texto-subtitulo);
   font-weight: 400;
   letter-spacing: 0.08em;
   color: var(--color-texto);
@@ -37,8 +37,8 @@
   box-sizing: border-box;
   span {
     display: block;
-    font-family: "Anton", sans-serif;
-    font-size: 32px;
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-titulo);
     line-height: 1;
     letter-spacing: 0.12em;
     padding-left: 0.12em;
@@ -47,7 +47,7 @@
   }
   p {
     margin: 0;
-    font-size: 15px;
+    font-size: var(--texto-pequeno);
     line-height: 1.2;
     color: var(--color-texto);
     font-style: normal;
@@ -58,16 +58,16 @@
 
 @media (min-width: 768px) and (max-width: 1024px) {
   .texto-cuenta-regresiva {
-    font-size: 19px;
+    font-size: var(--texto-subtitulo);
   }
   .item-contador {
     min-width: 88px;
     padding: 14px 10px;
     span {
-      font-size: 32px;
+      font-size: var(--texto-titulo);
     }
     p {
-      font-size: 14px;
+      font-size: var(--texto-pequeno);
     }
   }
 }
@@ -79,7 +79,7 @@
     margin: 1vw 0;
   }
   .texto-cuenta-regresiva {
-    font-size: 5vw;
+    font-size: var(--texto-subtitulo);
   }
   .contador-campus {
     gap: 2vw;
@@ -88,10 +88,10 @@
   .item-contador {
     padding: 2vw;
     span {
-      font-size: 24px;
+      font-size: var(--texto-titulo);
     }
     p {
-      font-size: 13px;
+      font-size: var(--texto-pequeno);
     }
   }
 }

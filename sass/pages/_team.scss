@@ -21,10 +21,9 @@
     color: var(--color-texto);
     h3 {
       margin: 8px 0;
-      font-family: "Anton", sans-serif;
-      font-size: clamp(20px, 1.6vw, 28px);
+      font-family: var(--letra-titulos);
+      font-size: var(--texto-titulo);
       text-transform: uppercase;
-      -webkit-text-stroke: 1px var(--color-fondo);
       letter-spacing: 0.02em;
       color: var(--color-texto);
       white-space: normal;
@@ -54,12 +53,11 @@
   align-items: center;
   justify-content: center;
   margin: clamp(4px, 0.6vw, 8px) 0;
-  font-family: "Anton", sans-serif;
-  font-size: clamp(18px, 1.4vw, 24px);
+  font-family: var(--letra-titulos);
+  font-size: var(--texto-subtitulo);
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--color-texto);
-  -webkit-text-stroke: 1px var(--color-fondo);
 }
 
 .frase-equipo {
@@ -68,14 +66,14 @@
   align-items: center;
   justify-content: center;
   margin: clamp(4px, 0.6vw, 8px) 0;
-  font-size: clamp(17px, 1.25vw, 21px);
+  font-size: var(--texto-normal);
   line-height: 1.45;
   font-weight: 700;
 }
 
 .bio-equipo {
   margin: 0;
-  font-size: clamp(15px, 1vw, 17px);
+  font-size: var(--texto-normal);
   line-height: 1.4;
 }
 
@@ -88,16 +86,15 @@
   margin: auto;
   padding: 0 20px;
   h1 {
-    font-family: "Anton", sans-serif;
-    font-size: clamp(36px, 3vw, 54px);
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-titular);
     text-transform: uppercase;
-    -webkit-text-stroke: 1px var(--color-fondo);
     text-align: center;
     color: var(--color-texto);
     margin: 0;
   }
   p {
-    font-size: clamp(18px, 1.35vw, 24px);
+    font-size: var(--texto-subtitulo);
     text-align: center;
     color: var(--color-texto);
     margin: 0;
@@ -115,11 +112,11 @@
   .presentacion-equipo {
     padding: 1vw;
     h1 {
-      font-size: 5vw;
+      font-size: var(--texto-titular);
       margin: 1vw 0;
     }
     p {
-      font-size: 2vw;
+      font-size: var(--texto-subtitulo);
       margin: 1vw 3vw;
     }
   }
@@ -134,7 +131,7 @@
       display: flex;
     flex-direction: column;
     h3 {
-        font-size: clamp(24px, 3vw, 32px);
+        font-size: var(--texto-titulo);
       }
       img {
         height: clamp(300px, 40vw, 390px);
@@ -149,11 +146,11 @@
   .presentacion-equipo {
     padding: clamp(4px, 0.8vw, 8px);
     h1 {
-      font-size: 5vw;
+      font-size: var(--texto-titular);
       line-height: 1.1;
     }
     p {
-      font-size: 3vw;
+      font-size: var(--texto-subtitulo);
       line-height: 1.4;
     }
   }
@@ -176,7 +173,7 @@
       padding: 1.25rem 1rem 1.4rem;
       margin-bottom: 2.2rem;
       h3 {
-        font-size: 5vw;
+        font-size: var(--texto-titulo);
         margin: 0 0 0.85rem;
         line-height: 1.15;
       }
@@ -199,7 +196,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 4vw;
+    font-size: var(--texto-subtitulo);
     margin: 0 0 0.9rem;
     line-height: 1.25;
   }
@@ -208,13 +205,13 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 3.5vw;
+    font-size: var(--texto-normal);
     margin: 0 0 0.85rem;
     line-height: 1.45;
   }
   .bio-equipo {
     margin: 0 0 0.85rem;
-    font-size: 3vw;
+    font-size: var(--texto-normal);
     line-height: 1.55;
   }
 

@@ -27,8 +27,8 @@
   display: block;
   margin-bottom: 0.45rem;
   color: var(--color-texto);
-  font-family: "Lato", sans-serif;
-  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-family: var(--letra-texto);
+  font-size: var(--texto-subtitulo);
   font-weight: 700;
   line-height: 1.2;
 }
@@ -78,7 +78,7 @@
 .bloque-confirmacion-inscripcion p,
 .bloque-formulario-campus > p {
   max-width: none;
-  font-size: clamp(1.15rem, 1.5vw, 1.35rem);
+  font-size: var(--texto-subtitulo);
   line-height: 1.55;
 }
 
@@ -121,7 +121,7 @@
 .enlace-formulario-campus {
   margin-top: 1rem;
   text-align: center;
-  font-size: 0.95rem;
+  font-size: var(--texto-normal);
 }
 
 .enlace-formulario-campus a {

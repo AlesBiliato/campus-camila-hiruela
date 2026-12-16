@@ -35,21 +35,21 @@
   flex-direction: column;
   align-items: center;
   h1 {
-    font-family: "Anton", sans-serif;
-    font-size: 32px;
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-titulo);
     text-transform: uppercase;
     -webkit-text-stroke: 1px var(--color-fondo);
     margin: 0 0 8px 0;
   }
   h2 {
-    font-family: "Anton", sans-serif;
-    font-size: 56px;
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-titular);
     text-transform: uppercase;
     -webkit-text-stroke: 1px var(--color-fondo);
     margin: 0 0 18px 0;
   }
   p {
-    font-size: 22px;
+    font-size: var(--texto-subtitulo);
     line-height: 1.5;
     margin: 0 0 22px 0;
     font-style: italic;
@@ -102,14 +102,14 @@
   box-shadow: 0 24px 80px rgb(3 38 82 / 0.38);
 }
 .galeria-cabecera { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; color: var(--color-texto); }
-.galeria-kicker { margin: 0 0 4px; color: var(--color-texto-suave); font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.galeria-kicker { margin: 0 0 4px; color: var(--color-texto-suave); font-size: var(--texto-pequeno); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
 .galeria-cabecera h2 { margin: 0; font: 400 clamp(30px, 4vw, 48px)/1 "Anton", sans-serif; letter-spacing: 0.02em; text-transform: uppercase; }
 .galeria-cerrar { width: 42px; height: 42px; flex: 0 0 auto; border: 1px solid rgb(245 249 255 / .5); border-radius: 50%; background: transparent; color: var(--color-texto); font-size: 31px; line-height: 1; cursor: pointer; }
 .galeria-cerrar:hover, .galeria-cerrar:focus-visible { background: var(--color-texto); color: var(--color-fondo); }
 .galeria-contenido { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(8px, 2vw, 24px); margin: 24px 0 18px; }
 .galeria-foto-principal { margin: 0; min-width: 0; }
 .galeria-foto-principal img { display: block; width: 100%; height: min(52dvh, 520px); object-fit: contain; border-radius: 14px; background: rgb(3 38 82 / .18); }
-.galeria-foto-principal figcaption { display: flex; justify-content: space-between; gap: 14px; margin-top: 10px; color: rgb(245 249 255 / .9); font-size: 14px; }
+.galeria-foto-principal figcaption { display: flex; justify-content: space-between; gap: 14px; margin-top: 10px; color: rgb(245 249 255 / .9); font-size: var(--texto-pequeno); }
 .galeria-foto-principal figcaption span { color: var(--color-texto-suave); white-space: nowrap; }
 .galeria-control { width: 44px; height: 44px; border: 1px solid rgb(245 249 255 / .55); border-radius: 50%; background: rgb(245 249 255 / .12); color: var(--color-texto); font-size: 36px; line-height: .7; cursor: pointer; }
 .galeria-control:hover, .galeria-control:focus-visible { background: var(--color-texto); color: var(--color-fondo); }
@@ -119,14 +119,14 @@
 .miniatura:hover, .miniatura.activa, .miniatura:focus-visible { border-color: var(--color-accion); opacity: 1; }
 
 @media (max-width: 767px) {
-  .boton-fotos-evento { margin-top: 8px; min-height: 48px; padding: 8px 24px; font-size: 18px; }
-  .boton-fotos-evento span { font-size: 21px; }
+  .boton-fotos-evento { margin-top: 8px; min-height: 48px; padding: 8px 24px; font-size: var(--texto-subtitulo); }
+  .boton-fotos-evento span { font-size: 1em; }
   .galeria-modal { padding: 10px; }
   .galeria-panel { padding: 18px 14px; border-radius: 18px; }
   .galeria-contenido { gap: 6px; margin: 18px 0 14px; }
   .galeria-control { width: 34px; height: 34px; font-size: 28px; }
   .galeria-foto-principal img { height: 48dvh; }
-  .galeria-foto-principal figcaption { display: block; font-size: 12px; line-height: 1.4; }
+  .galeria-foto-principal figcaption { display: block; font-size: var(--texto-pequeno); line-height: 1.4; }
   .galeria-foto-principal figcaption span { display: block; margin-top: 3px; }
   .galeria-miniaturas { gap: 5px; }
   .miniatura img { height: 48px; }
@@ -153,15 +153,15 @@
     .contenido-video {
       padding: clamp(12px, 2vh, 20px);
       h1 {
-        font-size: clamp(28px, 4vh, 32px);
+        font-size: var(--texto-titulo);
         margin-bottom: clamp(4px, 1vh, 8px);
       }
       h2 {
-        font-size: clamp(40px, 6vh, 56px);
+        font-size: var(--texto-titular);
         margin-bottom: clamp(10px, 2vh, 18px);
       }
       p {
-        font-size: clamp(16px, 2.5vh, 22px);
+        font-size: var(--texto-subtitulo);
         line-height: 1.35;
         margin-bottom: clamp(12px, 2vh, 22px);
       }
@@ -170,7 +170,7 @@
       margin-bottom: clamp(12px, 2vh, 26px);
     }
     .texto-cuenta-regresiva {
-      font-size: clamp(16px, 2.1vh, 18px);
+      font-size: var(--texto-subtitulo);
       margin-bottom: clamp(8px, 1.4vh, 12px);
     }
     .contador-campus {
@@ -180,15 +180,15 @@
       min-width: clamp(68px, 10vh, 80px);
       padding: clamp(8px, 1.6vh, 12px) 10px;
       span {
-        font-size: clamp(24px, 4.8vh, 32px);
+        font-size: var(--texto-titulo);
         margin-bottom: clamp(4px, 0.8vh, 6px);
       }
       p {
-        font-size: clamp(13px, 1.9vh, 15px);
+        font-size: var(--texto-pequeno);
       }
     }
     .boton-inscripcion {
-      font-size: clamp(18px, 3vh, 22px);
+      font-size: var(--texto-subtitulo);
       padding: clamp(10px, 1.8vh, 14px) clamp(24px, 2vw, 30px);
     }
   }
@@ -233,15 +233,15 @@
       padding: clamp(12px, 2dvh, 28px) 28px;
       gap: clamp(2px, 0.8dvh, 8px);
       h1 {
-        font-size: clamp(28px, 4dvh, 32px);
+        font-size: var(--texto-titulo);
         margin-bottom: clamp(4px, 1dvh, 10px);
       }
       h2 {
-        font-size: clamp(40px, 6dvh, 56px);
+        font-size: var(--texto-titular);
         margin-bottom: clamp(8px, 1.6dvh, 16px);
       }
       p {
-        font-size: clamp(17px, 2.5dvh, 22px);
+        font-size: var(--texto-subtitulo);
         line-height: 1.32;
         margin-bottom: clamp(10px, 1.8dvh, 20px);
       }
@@ -250,7 +250,7 @@
       margin-bottom: clamp(10px, 1.7dvh, 20px);
     }
     .texto-cuenta-regresiva {
-      font-size: clamp(16px, 2.1dvh, 19px);
+      font-size: var(--texto-subtitulo);
       margin-bottom: clamp(6px, 1dvh, 10px);
     }
     .contador-campus {
@@ -261,15 +261,15 @@
       min-width: clamp(72px, 10dvh, 88px);
       padding: clamp(8px, 1.3dvh, 12px) 8px;
       span {
-        font-size: clamp(25px, 4.2dvh, 32px);
+        font-size: var(--texto-titulo);
         margin-bottom: clamp(3px, 0.8dvh, 6px);
       }
       p {
-        font-size: clamp(12px, 1.8dvh, 14px);
+        font-size: var(--texto-pequeno);
       }
     }
     .boton-inscripcion {
-      font-size: clamp(18px, 2.8dvh, 20px);
+      font-size: var(--texto-subtitulo);
       padding: clamp(10px, 1.6dvh, 14px) 24px;
     }
   }
@@ -285,16 +285,16 @@
     padding: 40px 32px;
     gap: 8px;
     h1 {
-      font-size: 32px;
+      font-size: var(--texto-titulo);
       margin: 0 0 8px 0;
     }
     h2 {
-      font-size: 56px;
+      font-size: var(--texto-titular);
       line-height: 1.05;
       margin: 0 0 18px 0;
     }
     p {
-      font-size: 22px;
+      font-size: var(--texto-subtitulo);
       margin: 0 0 24px 0;
     }
   }
@@ -326,16 +326,16 @@
       padding: clamp(8px, 1.8dvh, 16px) 12px;
       gap: clamp(2px, 0.6dvh, 6px);
       h1 {
-        font-size: clamp(24px, 4dvh, 28px);
+        font-size: var(--texto-titulo);
         margin: 0 0 clamp(3px, 0.8dvh, 6px) 0;
       }
       h2 {
-        font-size: clamp(32px, 6dvh, 40px);
+        font-size: var(--texto-titular);
         margin: 0 0 clamp(6px, 1.2dvh, 10px) 0;
       }
       p {
         max-width: 92%;
-        font-size: clamp(13px, 2.3dvh, 16px);
+        font-size: var(--texto-normal);
         line-height: 1.28;
         margin: clamp(6px, 1.2dvh, 12px) 0 clamp(4px, 0.8dvh, 8px);
       }
@@ -344,7 +344,7 @@
       margin: clamp(4px, 0.8dvh, 8px) 0 clamp(8px, 1.4dvh, 12px);
     }
     .texto-cuenta-regresiva {
-      font-size: clamp(14px, 2.5dvh, 17px);
+      font-size: var(--texto-normal);
       margin-bottom: clamp(5px, 0.9dvh, 8px);
     }
     .contador-campus {
@@ -357,15 +357,15 @@
       min-width: 0;
       padding: clamp(6px, 1.2dvh, 9px) 4px;
       span {
-        font-size: clamp(20px, 4.4dvh, 27px);
+        font-size: var(--texto-titulo);
         margin-bottom: clamp(2px, 0.5dvh, 4px);
       }
       p {
-        font-size: clamp(10px, 1.9dvh, 12px);
+        font-size: var(--texto-pequeno);
       }
     }
     .boton-inscripcion {
-      font-size: clamp(17px, 3dvh, 20px);
+      font-size: var(--texto-subtitulo);
       padding: clamp(9px, 1.7dvh, 12px) 18px;
       margin: 0;
     }
@@ -381,16 +381,16 @@
     width: 100%;
     gap: 1vw;
     h1 {
-      font-size: 28px;
+      font-size: var(--texto-titulo);
       margin: 1vw;
     }
     h2 {
-      font-size: 40px;
+      font-size: var(--texto-titular);
       line-height: 1.05;
       margin: 1vw;
     }
     p {
-      font-size: 4vw;
+      font-size: var(--texto-normal);
       line-height: 1.35;
       margin: 4vw 0 1vw 0;
     }

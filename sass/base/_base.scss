@@ -19,6 +19,25 @@
   --color-exito: #2f9e6b;
   --color-error: #d64545;
   --color-atencion: #e6a817;
+
+  --letra-titulos: "Anton", sans-serif;
+  --letra-texto: "Lato", sans-serif;
+
+  --texto-titular: 56px;
+  --texto-titulo: 32px;
+  --texto-subtitulo: 20px;
+  --texto-normal: 17px;
+  --texto-pequeno: 14px;
+}
+
+// Movil, tambien girado (pantallas muy bajas)
+@media (max-width: 767px), (max-height: 500px) {
+  :root {
+    --texto-titular: 40px;
+    --texto-titulo: 28px;
+    --texto-subtitulo: 18px;
+    --texto-normal: 16px;
+  }
 }
 
 html,
@@ -26,6 +45,10 @@ body {
   min-height: 100%;
   margin: 0;
   font-family: $font-text;
+}
+
+body {
+  font-size: var(--texto-normal);
 }
 
 html {

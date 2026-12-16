@@ -17,7 +17,7 @@
 .etiqueta-galeria-campus {
   margin: 0 0 8px;
   color: var(--color-texto-suave);
-  font-size: 14px;
+  font-size: var(--texto-pequeno);
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;
@@ -25,18 +25,17 @@
 
 .encabezado-galeria-campus h1 {
   margin: 0 0 14px;
-  font-family: "Anton", sans-serif;
-  font-size: clamp(42px, 6vw, 72px);
+  font-family: var(--letra-titulos);
+  font-size: var(--texto-titular);
   font-weight: 400;
   line-height: 1;
   text-transform: uppercase;
-  -webkit-text-stroke: 1px var(--color-fondo);
 }
 
 .encabezado-galeria-campus > p:last-child {
   max-width: 650px;
   margin: 0 auto;
-  font-size: clamp(16px, 1.5vw, 20px);
+  font-size: var(--texto-subtitulo);
   line-height: 1.5;
 }
 
@@ -80,7 +79,7 @@
   left: 0;
   padding: 34px 16px 14px;
   color: var(--color-texto);
-  font-size: 15px;
+  font-size: var(--texto-pequeno);
   font-weight: 700;
   background: linear-gradient(transparent, rgb(3 38 82 / .88));
 }
@@ -112,7 +111,7 @@
 }
 .visor-panel-galeria-campus figure { grid-column: 2; margin: 0; min-width: 0; }
 .visor-panel-galeria-campus figure img { display: block; width: 100%; height: min(76dvh, 720px); object-fit: contain; border-radius: 12px; background: rgb(3 38 82 / .18); }
-.visor-panel-galeria-campus figcaption { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 12px; color: var(--color-texto); font-size: 14px; }
+.visor-panel-galeria-campus figcaption { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 12px; color: var(--color-texto); font-size: var(--texto-pequeno); }
 .visor-cerrar-galeria-campus { position: absolute; top: 12px; right: 12px; z-index: 1; width: 40px; height: 40px; border: 1px solid rgb(245 249 255 / .5); border-radius: 50%; background: rgb(3 38 82 / .9); color: var(--color-texto); font-size: 30px; line-height: 1; cursor: pointer; }
 .visor-control-galeria-campus { position: relative; display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 1px solid rgb(245 249 255 / .6); border-radius: 50%; background: rgb(245 249 255 / .12); color: transparent; font-size: 0; line-height: 1; cursor: pointer; }
 .visor-control-galeria-campus::before { content: ""; position: absolute; top: 50%; left: 50%; width: 18px; height: 22px; background: var(--color-texto); transform: translate(-50%, -50%); }
@@ -120,7 +119,7 @@
 .visor-anterior::before { clip-path: polygon(70% 0, 100% 0, 30% 50%, 100% 100%, 70% 100%, 0 50%); }
 .visor-siguiente::before { clip-path: polygon(30% 0, 100% 50%, 30% 100%, 0 100%, 70% 50%, 0 0); }
 .visor-control-galeria-campus:hover, .visor-control-galeria-campus:focus-visible, .visor-cerrar-galeria-campus:hover, .visor-cerrar-galeria-campus:focus-visible { background: var(--color-texto); color: var(--color-fondo); }
-.boton-descargar-foto { display: inline-flex; padding: 9px 14px; border: 1px solid rgb(245 249 255 / .55); border-radius: 999px; background: var(--color-accion); color: var(--color-fondo); font-size: 13px; font-weight: 700; text-decoration: none; }
+.boton-descargar-foto { display: inline-flex; padding: 9px 14px; border: 1px solid rgb(245 249 255 / .55); border-radius: 999px; background: var(--color-accion); color: var(--color-fondo); font-size: var(--texto-pequeno); font-weight: 700; text-decoration: none; }
 .boton-descargar-foto:hover, .boton-descargar-foto:focus-visible { background: var(--color-texto); }
 
 .aviso-privacidad-galeria {
@@ -128,18 +127,11 @@
   margin: 28px auto 34px;
   padding: 0 18px;
   color: rgb(245 249 255 / .72);
-  font-size: 13px;
+  font-size: var(--texto-pequeno);
   line-height: 1.5;
   text-align: center;
 }
 
-@media (min-width: 768px) {
-  .aviso-privacidad-galeria {
-    width: max-content;
-    max-width: 100%;
-    white-space: nowrap;
-  }
-}
 
 .foto-galeria-destacada {
   grid-row: span 2;
@@ -155,7 +147,7 @@
   }
 
   .encabezado-galeria-campus h1 {
-    font-size: clamp(36px, 12vw, 54px);
+    font-size: var(--texto-titular);
   }
 
   .grid-galeria-campus {
@@ -178,7 +170,7 @@
 
   .foto-galeria-campus figcaption {
     padding: 28px 10px 9px;
-    font-size: 12px;
+    font-size: var(--texto-pequeno);
   }
 
   .visor-galeria-campus { padding: 10px; }
@@ -186,6 +178,6 @@
   .visor-panel-galeria-campus figure img { height: 65dvh; }
   .visor-control-galeria-campus { width: 32px; height: 32px; }
   .visor-control-galeria-campus::before { width: 14px; height: 18px; }
-  .visor-panel-galeria-campus figcaption { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 12px; }
-  .boton-descargar-foto { margin-top: 8px; font-size: 12px; }
+  .visor-panel-galeria-campus figcaption { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: var(--texto-pequeno); }
+  .boton-descargar-foto { margin-top: 8px; font-size: var(--texto-pequeno); }
 }

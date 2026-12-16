@@ -68,11 +68,11 @@
     margin: 0;
   }
   li a {
-    font-family: "Lato", sans-serif;
+    font-family: var(--letra-texto);
     font-weight: 400;
     color: var(--color-texto);
     text-decoration: none;
-    font-size: clamp(15px, 1.8vh, 18px);
+    font-size: var(--texto-normal);
     text-transform: uppercase;
     padding: 8px 8px;
     min-height: 44px;
@@ -159,7 +159,7 @@
           width: 100%;
           min-height: 44px;
           box-sizing: border-box;
-          font-size: clamp(13px, 1.9dvh, 15px);
+          font-size: var(--texto-pequeno);
           text-align: center;
           justify-content: center;
           display: flex;
@@ -252,7 +252,7 @@
           width: 100%;
           min-height: 44px;
           box-sizing: border-box;
-          font-size: 15px;
+          font-size: var(--texto-normal);
           padding: 8px 10px;
           text-align: center;
           line-height: 1.15;

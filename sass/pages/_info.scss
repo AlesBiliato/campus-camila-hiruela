@@ -43,10 +43,9 @@
   position: relative;
   z-index: 1;
   h1, h2 {
-    font-family: "Anton", sans-serif;
-    font-size: 2vw;
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-titulo);
     text-transform: uppercase;
-    -webkit-text-stroke: 1px var(--color-fondo);
     display: inline-block;
     margin: 1vw 0;
     padding: 1vw;
@@ -59,7 +58,7 @@
 .intro-info-campus {
   max-width: 85%;
   margin: 1vw auto;
-  font-size: 20px;
+  font-size: var(--texto-subtitulo);
   line-height: 1.5;
   font-style: italic;
 }
@@ -94,10 +93,9 @@
     padding: 2px 10px;
   }
   h2, h3 {
-    font-family: "Anton", sans-serif;
-    font-size: 22px;
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-subtitulo);
     text-transform: uppercase;
-    -webkit-text-stroke: 1px var(--color-fondo);
     margin: 0.5vw 0;
     min-height: 32px;
     display: flex;
@@ -106,7 +104,7 @@
   }
   p {
     margin: 0;
-    font-size: 17px;
+    font-size: var(--texto-normal);
     line-height: 1.4;
   }
 }
@@ -122,10 +120,9 @@
   padding: 0.5vw;
   margin: 0.5vw 0;
   h2, h3 {
-    font-family: "Anton", sans-serif;
-    font-size: 1.5vw;
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-titulo);
     text-transform: uppercase;
-    -webkit-text-stroke: 1px var(--color-fondo);
     display: inline-block;
     margin: 0.5vw 0;
     padding: 10px 22px;
@@ -139,7 +136,7 @@
 
 .bloque-incluye-campus {
   text-align: center;
-  font-size: 2vw;
+  font-size: var(--texto-subtitulo);
 }
 
 .bloque-beneficios-campus {
@@ -147,10 +144,9 @@
 }
 
 .titulo-beneficios-campus {
-  font-family: "Anton", sans-serif;
-  font-size: 1.5vw;
+  font-family: var(--letra-titulos);
+  font-size: var(--texto-titulo);
   text-transform: uppercase;
-  -webkit-text-stroke: 1px var(--color-fondo);
   display: inline-block;
   margin: 0.5vw 0;
   padding: 10px 22px;
@@ -178,7 +174,7 @@
   border: 1px solid rgb(245 249 255 / 0.18);
   border-radius: 14px;
   text-align: center;
-  font-size: 16px;
+  font-size: var(--texto-normal);
   line-height: 1.5;
   font-weight: 400;
   box-sizing: border-box;
@@ -199,10 +195,9 @@
   text-align: center;
   backdrop-filter: blur(8px);
   h3, h4 {
-    font-family: "Anton", sans-serif;
-    font-size: 26px;
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-titulo);
     text-transform: uppercase;
-    -webkit-text-stroke: 1px var(--color-fondo);
     display: inline-block;
     margin: 0 0 10px 0;
     font-weight: 400;
@@ -210,14 +205,14 @@
   }
   p {
     margin: 6px 0;
-    font-size: 18px;
+    font-size: var(--texto-subtitulo);
     line-height: 1.45;
   }
   .etiqueta-promo {
     display: table;
     margin: 0 auto 10px;
     padding: 6px 12px;
-    font-size: 14px;
+    font-size: var(--texto-pequeno);
     font-weight: 700;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -249,7 +244,7 @@
   padding: 6px 0;
   background-color: color-mix(in srgb, var(--color-error) 70%, var(--color-fondo));
   color: var(--color-texto);
-  font-size: 13px;
+  font-size: var(--texto-pequeno);
   font-weight: 700;
   letter-spacing: 0.12em;
   text-align: center;
@@ -267,10 +262,10 @@
 }
 
 .precio-promo {
-  font-size: 32px;
+  font-size: var(--texto-titulo);
   line-height: 1.1;
   strong {
-    font-family: "Anton", sans-serif;
+    font-family: var(--letra-titulos);
     font-weight: 400;
     letter-spacing: 0.02em;
   }
@@ -282,7 +277,7 @@
 }
 
 .detalle-promo {
-  font-size: 16px;
+  font-size: var(--texto-normal);
   opacity: 0.95;
 }
 
@@ -297,17 +292,16 @@
     color: var(--color-texto);
   }
   h3 {
-    font-family: "Anton", sans-serif;
-    font-size: 30px;
+    font-family: var(--letra-titulos);
+    font-size: var(--texto-titulo);
     text-transform: uppercase;
-    -webkit-text-stroke: 1px var(--color-fondo);
     margin: 0 0 14px 0;
     font-weight: 400;
     letter-spacing: 0.02em;
   }
   p {
     margin: 0;
-    font-size: 20px;
+    font-size: var(--texto-subtitulo);
     line-height: 1.6;
     font-style: italic;
     text-shadow:
@@ -321,7 +315,7 @@
 .ubicacion-campus {
   color: var(--color-texto);
   text-decoration: none;
-  font-size: 17px;
+  font-size: var(--texto-normal);
   line-height: 1.4;
   display: inline-flex;
   align-items: center;
@@ -371,8 +365,7 @@
   .info-campus {
     padding: 0 5vw;
     h2, h3 {
-      font-size: 3.5vw;
-      -webkit-text-stroke: 0.7px var(--color-fondo);
+      font-size: var(--texto-titulo);
       margin: 1vw 0;
       border-radius: $radius-sm;
     }
@@ -389,10 +382,10 @@
   }
   .contenedor-info-campus h1,
   .contenedor-info-campus h2 {
-    font-size: 4vw;
+    font-size: var(--texto-titulo);
   }
   .intro-info-campus {
-    font-size: 3vw;
+    font-size: var(--texto-normal);
   }
   .datos-campus {
     grid-template-columns: repeat(2, 1fr);
@@ -403,7 +396,7 @@
       align-items: center;
       justify-content: center;
       gap: 6px;
-      font-size: 2.5vw;
+      font-size: var(--texto-normal);
       line-height: 1.3;
       border-radius: $radius-sm;
       border: 2px dashed $border-white-35;
@@ -414,7 +407,7 @@
     border-radius: 12px;
     margin: 0;
     p {
-      font-size: 2.5vw;
+      font-size: var(--texto-normal);
       line-height: 1.3;
     }
   }
@@ -427,15 +420,15 @@
     flex: initial;
     min-height: auto;
     padding: 1vw;
-    font-size: 3vw;
+    font-size: var(--texto-normal);
     line-height: 1.45;
   }
   .etiqueta-promo {
-    font-size: 12px;
+    font-size: var(--texto-pequeno);
     padding: 5px 10px;
   }
   .precio-promo {
-    font-size: 26px;
+    font-size: var(--texto-titulo);
   }
   .ubicacion-campus img {
     width: 14px;
@@ -448,7 +441,7 @@
   }
   .promo-campus h3,
   .promo-campus h4 {
-    font-size: 3.5vw;
+    font-size: var(--texto-normal);
     margin: 1vw;
     padding: 5px 10px;
   }
@@ -456,13 +449,13 @@
     top: 14px;
     right: -48px;
     width: 150px;
-    font-size: 11px;
+    font-size: var(--texto-pequeno);
   }
   .promo-campus p {
-    font-size: 13px;
+    font-size: var(--texto-pequeno);
   }
   .cierre-info-campus p {
-    font-size: 15px;
+    font-size: var(--texto-normal);
   }
   .cierre-info-campus img {
     width: 35px;
@@ -491,7 +484,7 @@ $info-proximamente-bg: rgb(3 38 82 / 0.88);
     margin-bottom: 14px;
     color: var(--color-texto-suave);
     font-family: $font-title;
-    font-size: clamp(22px, 3vw, 34px);
+    font-size: var(--texto-titulo);
     text-transform: uppercase;
   }
 
@@ -499,14 +492,14 @@ $info-proximamente-bg: rgb(3 38 82 / 0.88);
     margin: 0 0 18px;
     color: $color-white;
     font-family: $font-title;
-    font-size: clamp(30px, 5vw, 58px);
+    font-size: var(--texto-titular);
     line-height: 1.08;
   }
 
   p {
     margin: 8px 0;
     color: $color-white;
-    font-size: clamp(16px, 2vw, 21px);
+    font-size: var(--texto-normal);
     line-height: 1.5;
   }
 }

@@ -5,7 +5,7 @@
 
 .boton-inscripcion {
   display: inline-block;
-  font-family: "Anton", sans-serif;
+  font-family: var(--letra-titulos);
   background-color: var(--color-marca);
   color: var(--color-texto);
   text-decoration: none;
@@ -15,7 +15,7 @@
   overflow: hidden;
   padding: 14px 30px;
   border-radius: 8px;
-  font-size: 22px;
+  font-size: var(--texto-subtitulo);
   font-weight: 400;
   letter-spacing: 0.08em;
   margin-top: 0;
@@ -71,7 +71,7 @@
 
 @media (min-width: 768px) and (max-width: 1024px) {
   .boton-inscripcion {
-    font-size: 20px;
+    font-size: var(--texto-subtitulo);
     padding: 14px 26px;
   }
 }
@@ -80,7 +80,7 @@
 
 @media (max-width: 767px) {
   .boton-inscripcion {
-    font-size: 18px;
+    font-size: var(--texto-subtitulo);
     padding: 2vw;
     margin: 1vw;
   }
