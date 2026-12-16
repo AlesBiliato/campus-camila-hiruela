@@ -362,13 +362,13 @@ select {
   position: relative;
   padding-top: 8px;
 }
-.pie-campus::before {
+.pagina-inicio .pie-campus::before {
   content: "";
   position: absolute;
   top: 0;
   left: 50%;
   width: 100vw;
-  border-top: 2px solid var(--color-marca-claro);
+  border-top: 2px solid var(--color-fondo);
   transform: translateX(-50%);
 }
 
@@ -444,7 +444,10 @@ body {
   padding: clamp(8px, 1.2vh, 18px) 2vw;
   box-sizing: border-box;
   gap: 1vw;
-  border-bottom: 2px solid var(--color-marca-claro);
+}
+
+.pagina-inicio .cabecera-principal {
+  border-bottom: 2px solid var(--color-fondo);
 }
 
 .header-izquierda,
@@ -1462,6 +1465,20 @@ html.presentacion::before {
   margin-top: 0;
 }
 
+.video-inicio::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: rgba(0, 0, 0, 0.45);
+  pointer-events: none;
+}
+
+@media (max-width: 767px) {
+  .video-inicio::before {
+    background-color: rgba(0, 0, 0, 0.55);
+  }
+}
 /* ==========================================================
     07. PAGINA DE INFORMACION
     Fecha, lugar, beneficios, promociones y cierre de la pagina.

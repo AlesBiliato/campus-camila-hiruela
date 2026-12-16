@@ -12,7 +12,11 @@
   padding: clamp(8px, 1.2vh, 18px) 2vw;
   box-sizing: border-box;
   gap: 1vw;
-  border-bottom: 2px solid var(--color-marca-claro);
+}
+
+// La linea de separacion solo se ve en Inicio
+.pagina-inicio .cabecera-principal {
+  border-bottom: 2px solid var(--color-fondo);
 }
 
 .header-izquierda,

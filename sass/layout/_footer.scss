@@ -309,18 +309,18 @@
   gap: clamp(10px, 1.4vw, 18px);
 }
 
-// Linea de separacion del pie, de lado a lado
+// Linea de separacion del pie, de lado a lado (solo en Inicio)
 .pie-campus {
   position: relative;
   padding-top: 8px;
 
-  &::before {
+  .pagina-inicio &::before {
     content: "";
     position: absolute;
     top: 0;
     left: 50%;
     width: 100vw;
-    border-top: 2px solid var(--color-marca-claro);
+    border-top: 2px solid var(--color-fondo);
     transform: translateX(-50%);
   }
 }
