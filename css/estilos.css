@@ -78,7 +78,6 @@ select {
   gap: 18px;
   flex-wrap: wrap;
   background: rgba(3, 38, 82, 0.28);
-  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 18px;
   backdrop-filter: blur(8px);
 }
@@ -106,8 +105,6 @@ select {
   border-radius: 999px;
   text-decoration: none;
   color: white;
-  background-color: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
   transition: 0.2s ease;
 }
 .item-contacto-campus img {
@@ -122,9 +119,11 @@ select {
   letter-spacing: 0.04em;
 }
 .item-contacto-campus:hover {
-  transform: translateY(-1px);
   background-color: rgba(255, 255, 255, 0.16);
-  border-color: rgba(255, 255, 255, 0.28);
+}
+.item-contacto-campus:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
 }
 
 .entidad-campus {
@@ -302,7 +301,7 @@ select {
     min-width: 0;
     justify-content: center;
     padding: clamp(6px, 1.1dvh, 8px) 0;
-    min-height: clamp(34px, 8.5vw, 40px);
+    min-height: 44px;
     border-radius: 12px;
   }
   .item-contacto-campus img {
@@ -447,17 +446,21 @@ select {
   text-decoration: none;
   font-size: clamp(15px, 1.8vh, 18px);
   text-transform: uppercase;
-  border: 2px solid white;
-  background-color: rgba(3, 38, 82, 0.8);
-  padding: clamp(5px, 0.8vh, 6px) clamp(10px, 1vw, 14px);
-  border-radius: 6px;
-  display: inline-block;
-  transition: 0.2s ease;
+  padding: 8px 8px;
+  min-height: 44px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
 }
-.inicio-nav li a:hover {
-  background-color: white;
-  color: rgb(3, 38, 82);
-  border-color: rgb(3, 38, 82);
+.inicio-nav li a:hover,
+.inicio-nav li a[aria-current=page] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+.inicio-nav li a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
 }
 
 .menu-toggle {
@@ -527,7 +530,7 @@ select {
   }
   .inicio-nav ul li a {
     width: 100%;
-    min-height: clamp(36px, 5.2dvh, 46px);
+    min-height: 44px;
     box-sizing: border-box;
     font-size: clamp(13px, 1.9dvh, 15px);
     text-align: center;
@@ -618,7 +621,7 @@ select {
     justify-content: center;
     align-items: center;
     width: 100%;
-    min-height: 42px;
+    min-height: 44px;
     box-sizing: border-box;
     font-size: 15px;
     padding: 8px 10px;
@@ -850,14 +853,14 @@ select {
 }
 .contenido-video h1 {
   font-family: "Anton", sans-serif;
-  font-size: 40px;
+  font-size: 32px;
   text-transform: uppercase;
   -webkit-text-stroke: 1px black;
   margin: 0 0 8px 0;
 }
 .contenido-video h2 {
   font-family: "Anton", sans-serif;
-  font-size: 60px;
+  font-size: 56px;
   text-transform: uppercase;
   -webkit-text-stroke: 1px black;
   margin: 0 0 18px 0;
@@ -873,13 +876,14 @@ select {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin-top: 18px;
-  padding: 13px 24px;
+  margin-top: 0;
+  min-height: 56px;
+  padding: 16px 32px;
   border: 2px solid white;
   border-radius: 999px;
   background: linear-gradient(135deg, #72d8ff, #b5edff);
   color: #032652;
-  font: 400 18px/1.1 "Anton", sans-serif;
+  font: 400 20px/1.1 "Anton", sans-serif;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   text-decoration: none;
@@ -1055,9 +1059,10 @@ select {
 
 @media (max-width: 767px) {
   .boton-fotos-evento {
-    margin-top: 10px;
-    padding: 10px 16px;
-    font-size: 15px;
+    margin-top: 8px;
+    min-height: 48px;
+    padding: 8px 24px;
+    font-size: 18px;
   }
   .boton-fotos-evento span {
     font-size: 21px;
@@ -1119,11 +1124,11 @@ select {
     padding: clamp(12px, 2vh, 20px);
   }
   .pagina-inicio .contenido-video h1 {
-    font-size: clamp(30px, 5vh, 40px);
+    font-size: clamp(28px, 4vh, 32px);
     margin-bottom: clamp(4px, 1vh, 8px);
   }
   .pagina-inicio .contenido-video h2 {
-    font-size: clamp(42px, 7vh, 60px);
+    font-size: clamp(40px, 6vh, 56px);
     margin-bottom: clamp(10px, 2vh, 18px);
   }
   .pagina-inicio .contenido-video p {
@@ -1193,11 +1198,11 @@ select {
     gap: clamp(2px, 0.8dvh, 8px);
   }
   .pagina-inicio .contenido-video h1 {
-    font-size: clamp(30px, 5dvh, 40px);
+    font-size: clamp(28px, 4dvh, 32px);
     margin-bottom: clamp(4px, 1dvh, 10px);
   }
   .pagina-inicio .contenido-video h2 {
-    font-size: clamp(42px, 7dvh, 62px);
+    font-size: clamp(40px, 6dvh, 56px);
     margin-bottom: clamp(8px, 1.6dvh, 16px);
   }
   .pagina-inicio .contenido-video p {
@@ -1251,11 +1256,11 @@ select {
     gap: 8px;
   }
   .contenido-video h1 {
-    font-size: 40px;
-    margin: 0 0 12px 0;
+    font-size: 32px;
+    margin: 0 0 8px 0;
   }
   .contenido-video h2 {
-    font-size: 68px;
+    font-size: 56px;
     line-height: 1.05;
     margin: 0 0 18px 0;
   }
@@ -1291,11 +1296,11 @@ select {
     gap: clamp(2px, 0.6dvh, 6px);
   }
   .pagina-inicio .contenido-video h1 {
-    font-size: clamp(24px, 5dvh, 34px);
+    font-size: clamp(24px, 4dvh, 28px);
     margin: 0 0 clamp(3px, 0.8dvh, 6px) 0;
   }
   .pagina-inicio .contenido-video h2 {
-    font-size: clamp(30px, 6.4dvh, 42px);
+    font-size: clamp(32px, 6dvh, 40px);
     margin: 0 0 clamp(6px, 1.2dvh, 10px) 0;
   }
   .pagina-inicio .contenido-video p {
@@ -1348,11 +1353,11 @@ select {
     gap: 1vw;
   }
   .contenido-video h1 {
-    font-size: 8vw;
+    font-size: 28px;
     margin: 1vw;
   }
   .contenido-video h2 {
-    font-size: 8vw;
+    font-size: 40px;
     line-height: 1.05;
     margin: 1vw;
   }
@@ -1896,7 +1901,7 @@ select {
 .equipo article h3 {
   margin: 8px 0;
   font-family: "Anton", sans-serif;
-  font-size: clamp(26px, 1.8vw, 34px);
+  font-size: clamp(20px, 1.6vw, 28px);
   text-transform: uppercase;
   -webkit-text-stroke: 1px black;
   letter-spacing: 0.02em;
@@ -1915,6 +1920,26 @@ select {
   margin: 0 auto;
 }
 
+.equipo .camila-hiruela h3 {
+  font-size: 32px;
+}
+.equipo .camila-hiruela img {
+  max-width: 480px;
+}
+
+@media (min-width: 1200px) {
+  .equipo {
+    grid-template-columns: minmax(0, 1.6fr) repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .equipo .camila-hiruela {
+    grid-column: 1/-1;
+  }
+  .equipo .camila-hiruela img {
+    height: 600px;
+  }
+}
 .contenedor-equipo {
   margin: clamp(18px, 2vw, 32px) 0;
   text-align: center;
@@ -1998,7 +2023,7 @@ select {
     margin: 2vw 0;
   }
   .equipo {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
     width: min(980px, 100% - 24px);
   }
@@ -2061,6 +2086,13 @@ select {
   }
   .equipo article:last-child {
     margin-bottom: 2rem;
+  }
+  .equipo .camila-hiruela h3 {
+    font-size: 32px;
+  }
+  .equipo .camila-hiruela img {
+    width: 100%;
+    height: 100vw;
   }
   .rol-equipo {
     min-height: auto;

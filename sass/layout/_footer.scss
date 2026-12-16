@@ -14,7 +14,6 @@
   gap: 18px;
   flex-wrap: wrap;
   background: rgba(3, 38, 82, 0.28);
-  border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 18px;
   backdrop-filter: blur(8px);
 }
@@ -42,8 +41,6 @@
   border-radius: 999px;
   text-decoration: none;
   color: white;
-  background-color: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
   transition: 0.2s ease;
   img {
     width: 22px;
@@ -57,9 +54,11 @@
     letter-spacing: 0.04em;
   }
   &:hover {
-    transform: translateY(-1px);
     background-color: rgba(255, 255, 255, 0.16);
-    border-color: rgba(255, 255, 255, 0.28);
+  }
+  &:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
   }
 }
 
@@ -258,7 +257,7 @@
     min-width: 0;
     justify-content: center;
     padding: clamp(6px, 1.1dvh, 8px) 0;
-    min-height: clamp(34px, 8.5vw, 40px);
+    min-height: 44px;
     border-radius: 12px;
     img {
       width: clamp(16px, 4.6vw, 20px);

@@ -59,17 +59,21 @@
     text-decoration: none;
     font-size: clamp(15px, 1.8vh, 18px);
     text-transform: uppercase;
-    border: 2px solid white;
-    background-color: rgba(3, 38, 82, 0.8);
-    padding: clamp(5px, 0.8vh, 6px) clamp(10px, 1vw, 14px);
-    border-radius: 6px;
-    display: inline-block;
-    transition: 0.2s ease;
+    padding: 8px 8px;
+    min-height: 44px;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
   }
-  li a:hover {
-    background-color: white;
-    color: $color-blue-dark;
-    border-color: $color-blue-dark;
+  li a:hover,
+  li a[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+  }
+  li a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
   }
 }
 
@@ -138,7 +142,7 @@
         min-width: 0;
         a {
           width: 100%;
-          min-height: clamp(36px, 5.2dvh, 46px);
+          min-height: 44px;
           box-sizing: border-box;
           font-size: clamp(13px, 1.9dvh, 15px);
           text-align: center;
@@ -231,7 +235,7 @@
           justify-content: center;
           align-items: center;
           width: 100%;
-          min-height: 42px;
+          min-height: 44px;
           box-sizing: border-box;
           font-size: 15px;
           padding: 8px 10px;

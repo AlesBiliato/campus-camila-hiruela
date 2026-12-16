@@ -47,14 +47,14 @@
   align-items: center;
   h1 {
     font-family: "Anton", sans-serif;
-    font-size: 40px;
+    font-size: 32px;
     text-transform: uppercase;
     -webkit-text-stroke: 1px black;
     margin: 0 0 8px 0;
   }
   h2 {
     font-family: "Anton", sans-serif;
-    font-size: 60px;
+    font-size: 56px;
     text-transform: uppercase;
     -webkit-text-stroke: 1px black;
     margin: 0 0 18px 0;
@@ -71,13 +71,14 @@
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin-top: 18px;
-  padding: 13px 24px;
+  margin-top: 0;
+  min-height: 56px;
+  padding: 16px 32px;
   border: 2px solid white;
   border-radius: 999px;
   background: linear-gradient(135deg, #72d8ff, #b5edff);
   color: #032652;
-  font: 400 18px/1.1 "Anton", sans-serif;
+  font: 400 20px/1.1 "Anton", sans-serif;
   letter-spacing: .04em;
   text-transform: uppercase;
   text-decoration: none;
@@ -128,7 +129,7 @@
 .miniatura:hover, .miniatura.activa, .miniatura:focus-visible { border-color: #72d8ff; opacity: 1; }
 
 @media (max-width: 767px) {
-  .boton-fotos-evento { margin-top: 10px; padding: 10px 16px; font-size: 15px; }
+  .boton-fotos-evento { margin-top: 8px; min-height: 48px; padding: 8px 24px; font-size: 18px; }
   .boton-fotos-evento span { font-size: 21px; }
   .galeria-modal { padding: 10px; }
   .galeria-panel { padding: 18px 14px; border-radius: 18px; }
@@ -162,11 +163,11 @@
     .contenido-video {
       padding: clamp(12px, 2vh, 20px);
       h1 {
-        font-size: clamp(30px, 5vh, 40px);
+        font-size: clamp(28px, 4vh, 32px);
         margin-bottom: clamp(4px, 1vh, 8px);
       }
       h2 {
-        font-size: clamp(42px, 7vh, 60px);
+        font-size: clamp(40px, 6vh, 56px);
         margin-bottom: clamp(10px, 2vh, 18px);
       }
       p {
@@ -242,11 +243,11 @@
       padding: clamp(12px, 2dvh, 28px) 28px;
       gap: clamp(2px, 0.8dvh, 8px);
       h1 {
-        font-size: clamp(30px, 5dvh, 40px);
+        font-size: clamp(28px, 4dvh, 32px);
         margin-bottom: clamp(4px, 1dvh, 10px);
       }
       h2 {
-        font-size: clamp(42px, 7dvh, 62px);
+        font-size: clamp(40px, 6dvh, 56px);
         margin-bottom: clamp(8px, 1.6dvh, 16px);
       }
       p {
@@ -301,11 +302,11 @@
     padding: 40px 32px;
     gap: 8px;
     h1 {
-      font-size: 40px;
-      margin: 0 0 12px 0;
+      font-size: 32px;
+      margin: 0 0 8px 0;
     }
     h2 {
-      font-size: 68px;
+      font-size: 56px;
       line-height: 1.05;
       margin: 0 0 18px 0;
     }
@@ -342,11 +343,11 @@
       padding: clamp(8px, 1.8dvh, 16px) 12px;
       gap: clamp(2px, 0.6dvh, 6px);
       h1 {
-        font-size: clamp(24px, 5dvh, 34px);
+        font-size: clamp(24px, 4dvh, 28px);
         margin: 0 0 clamp(3px, 0.8dvh, 6px) 0;
       }
       h2 {
-        font-size: clamp(30px, 6.4dvh, 42px);
+        font-size: clamp(32px, 6dvh, 40px);
         margin: 0 0 clamp(6px, 1.2dvh, 10px) 0;
       }
       p {
@@ -400,11 +401,11 @@
     width: 100%;
     gap: 1vw;
     h1 {
-      font-size: 8vw;
+      font-size: 28px;
       margin: 1vw;
     }
     h2 {
-      font-size: 8vw;
+      font-size: 40px;
       line-height: 1.05;
       margin: 1vw;
     }
